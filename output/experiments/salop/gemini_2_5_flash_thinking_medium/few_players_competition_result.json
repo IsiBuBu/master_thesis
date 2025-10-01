@@ -1,0 +1,3908 @@
+{
+  "game_name": "salop",
+  "experiment_type": "structural_variations",
+  "condition_name": "few_players",
+  "challenger_model": "gemini_2_5_flash_thinking_medium",
+  "simulation_results": [
+    {
+      "simulation_id": 0,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 20.0
+        },
+        "defender_2": {
+          "price": 28.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 43100.0,
+        "defender_2": 42950.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 2100.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5353,
+            "output_tokens": 14,
+            "thinking_tokens": 4974,
+            "response_time": 36.81316900253296
+          },
+          "defender_1": {
+            "content": "{\"price\": 20.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.7795500755310059
+          },
+          "defender_2": {
+            "content": "{\"price\": 28.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.8220970630645752
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 1,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 22.5
+        },
+        "defender_2": {
+          "price": 29.99
+        }
+      },
+      "payoffs": {
+        "challenger": 12950.0,
+        "defender_1": 52100.0,
+        "defender_2": 427.7600000000824
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 600.0,
+          "defender_1": 3600.0,
+          "defender_2": 24.00000000000375
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5424,
+            "output_tokens": 10,
+            "thinking_tokens": 5049,
+            "response_time": 37.85193991661072
+          },
+          "defender_1": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.8577580451965332
+          },
+          "defender_2": {
+            "content": "{\"price\": 29.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 0.9420287609100342
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 2,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 24.0
+        },
+        "defender_2": {
+          "price": 22.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 57500.0,
+        "defender_2": 52100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5513,
+            "output_tokens": 14,
+            "thinking_tokens": 5134,
+            "response_time": 35.073121070861816
+          },
+          "defender_1": {
+            "content": "{\"price\": 24.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.8895139694213867
+          },
+          "defender_2": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.9004499912261963
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 3,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 24.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 60200.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4172,
+            "output_tokens": 14,
+            "thinking_tokens": 3793,
+            "response_time": 29.428832054138184
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.8060319423675537
+          },
+          "defender_2": {
+            "content": "{\"price\": 24.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 0.7619161605834961
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 4,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 19.0
+        },
+        "defender_2": {
+          "price": 27.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 39500.0,
+        "defender_2": 59149.99999999999
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 2999.9999999999995
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5180,
+            "output_tokens": 10,
+            "thinking_tokens": 4805,
+            "response_time": 33.23226499557495
+          },
+          "defender_1": {
+            "content": "{\"price\": 19.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.2565629482269287
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.3568909168243408
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 5,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 27.75
+        },
+        "defender_2": {
+          "price": 21.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 59149.99999999999,
+        "defender_2": 49400.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2999.9999999999995,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4490,
+            "output_tokens": 10,
+            "thinking_tokens": 4115,
+            "response_time": 35.237581729888916
+          },
+          "defender_1": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.3922359943389893
+          },
+          "defender_2": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.4186208248138428
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 6,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 21.75
+        },
+        "defender_2": {
+          "price": 25.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 49400.0,
+        "defender_2": 62900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4749,
+            "output_tokens": 10,
+            "thinking_tokens": 4374,
+            "response_time": 36.191752910614014
+          },
+          "defender_1": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.4288561344146729
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.9946119785308838
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 7,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 19.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 41300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5727,
+            "output_tokens": 14,
+            "thinking_tokens": 5348,
+            "response_time": 40.28714609146118
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.9880359172821045
+          },
+          "defender_2": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.9888770580291748
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 8,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 17.25
+        },
+        "defender_2": {
+          "price": 25.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 33200.0,
+        "defender_2": 61100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5629,
+            "output_tokens": 10,
+            "thinking_tokens": 5254,
+            "response_time": 39.465429067611694
+          },
+          "defender_1": {
+            "content": "{\"price\": 17.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 2.599890947341919
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 2.6729931831359863
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 9,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 21.75
+        },
+        "defender_2": {
+          "price": 27.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 49400.0,
+        "defender_2": 68300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4597,
+            "output_tokens": 10,
+            "thinking_tokens": 4222,
+            "response_time": 32.914554834365845
+          },
+          "defender_1": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 3.2176461219787598
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 3.217682361602783
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 10,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.0
+        },
+        "defender_2": {
+          "price": 29.85
+        }
+      },
+      "payoffs": {
+        "challenger": 12950.0,
+        "defender_1": 61100.0,
+        "defender_2": 7765.999999999926
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 600.0,
+          "defender_1": 3600.0,
+          "defender_2": 359.9999999999966
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4860,
+            "output_tokens": 14,
+            "thinking_tokens": 4481,
+            "response_time": 33.87688207626343
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 3.8280298709869385
+          },
+          "defender_2": {
+            "content": "{\"price\": 29.85}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 4.449515104293823
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 11,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 19.5
+        },
+        "defender_2": {
+          "price": 26.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 41300.0,
+        "defender_2": 64700.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4799,
+            "output_tokens": 14,
+            "thinking_tokens": 4420,
+            "response_time": 35.68594574928284
+          },
+          "defender_1": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 30.041594982147217
+          },
+          "defender_2": {
+            "content": "{\"price\": 26.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 30.65903902053833
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 12,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 25.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 62900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5252,
+            "output_tokens": 14,
+            "thinking_tokens": 4873,
+            "response_time": 66.50016593933105
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 33.38253903388977
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 33.69877910614014
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 13,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 22.5
+        },
+        "defender_2": {
+          "price": 25.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 52100.0,
+        "defender_2": 62900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5090,
+            "output_tokens": 14,
+            "thinking_tokens": 4711,
+            "response_time": 67.16824984550476
+          },
+          "defender_1": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 34.34687924385071
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 34.34694695472717
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 14,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.0
+        },
+        "defender_2": {
+          "price": 25.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 61100.0,
+        "defender_2": 61100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5096,
+            "output_tokens": 10,
+            "thinking_tokens": 4721,
+            "response_time": 67.73384809494019
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 34.96022391319275
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 35.46216893196106
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 15,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 15.0
+        },
+        "defender_2": {
+          "price": 28.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 25100.0,
+        "defender_2": 42950.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 2100.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5010,
+            "output_tokens": 14,
+            "thinking_tokens": 4631,
+            "response_time": 70.8658561706543
+          },
+          "defender_1": {
+            "content": "{\"price\": 15.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 35.73531699180603
+          },
+          "defender_2": {
+            "content": "{\"price\": 28.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 36.19131326675415
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 16,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 24.75
+        },
+        "defender_2": {
+          "price": 25.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 60200.0,
+        "defender_2": 61100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5139,
+            "output_tokens": 10,
+            "thinking_tokens": 4764,
+            "response_time": 69.77878618240356
+          },
+          "defender_1": {
+            "content": "{\"price\": 24.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 36.28480315208435
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 36.67636489868164
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 17,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 27.75
+        },
+        "defender_2": {
+          "price": 25.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 59149.99999999999,
+        "defender_2": 61100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2999.9999999999995,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5053,
+            "output_tokens": 14,
+            "thinking_tokens": 4674,
+            "response_time": 69.04427576065063
+          },
+          "defender_1": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 36.7764048576355
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 37.2108108997345
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 18,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 26.25
+        },
+        "defender_2": {
+          "price": 16.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 65600.0,
+        "defender_2": 30500.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4836,
+            "output_tokens": 10,
+            "thinking_tokens": 4461,
+            "response_time": 70.51841306686401
+          },
+          "defender_1": {
+            "content": "{\"price\": 26.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 37.29419279098511
+          },
+          "defender_2": {
+            "content": "{\"price\": 16.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 37.82789611816406
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 19,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 19.5
+        },
+        "defender_2": {
+          "price": 22.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 41300.0,
+        "defender_2": 52100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4893,
+            "output_tokens": 14,
+            "thinking_tokens": 4514,
+            "response_time": 68.44821095466614
+          },
+          "defender_1": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 38.44643998146057
+          },
+          "defender_2": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 38.44480323791504
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 20,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.89
+        },
+        "defender_2": {
+          "price": 27.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 64304.0,
+        "defender_2": 59149.99999999999
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 2999.9999999999995
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5093,
+            "output_tokens": 10,
+            "thinking_tokens": 4718,
+            "response_time": 76.53224897384644
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.89}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 39.05547523498535
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 39.543768882751465
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 21,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 28.5
+        },
+        "defender_2": {
+          "price": 26.6
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 42950.0,
+        "defender_2": 66860.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2100.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 6201,
+            "output_tokens": 14,
+            "thinking_tokens": 5822,
+            "response_time": 79.46601891517639
+          },
+          "defender_1": {
+            "content": "{\"price\": 28.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 40.28459906578064
+          },
+          "defender_2": {
+            "content": "{\"price\": 26.6}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 40.90086102485657
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 22,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 20.25
+        },
+        "defender_2": {
+          "price": 21.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 44000.0,
+        "defender_2": 49400.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5356,
+            "output_tokens": 14,
+            "thinking_tokens": 4977,
+            "response_time": 78.17186784744263
+          },
+          "defender_1": {
+            "content": "{\"price\": 20.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 41.51353192329407
+          },
+          "defender_2": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 42.129496812820435
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 23,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 19.5
+        },
+        "defender_2": {
+          "price": 21.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 41300.0,
+        "defender_2": 49400.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4695,
+            "output_tokens": 10,
+            "thinking_tokens": 4320,
+            "response_time": 74.48859000205994
+          },
+          "defender_1": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 67.11135506629944
+          },
+          "defender_2": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 67.7332968711853
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 24,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 28.8
+        },
+        "defender_2": {
+          "price": 28.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 41083.99999999996,
+        "defender_2": 62630.00000000002
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 1979.9999999999982,
+          "defender_2": 3060.000000000001
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5311,
+            "output_tokens": 10,
+            "thinking_tokens": 4936,
+            "response_time": 102.54347109794617
+          },
+          "defender_1": {
+            "content": "{\"price\": 28.8}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 68.34228610992432
+          },
+          "defender_2": {
+            "content": "{\"price\": 28.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 68.34231400489807
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 25,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.0
+        },
+        "defender_2": {
+          "price": 29.99
+        }
+      },
+      "payoffs": {
+        "challenger": 12950.0,
+        "defender_1": 61100.0,
+        "defender_2": 427.7600000000824
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 600.0,
+          "defender_1": 3600.0,
+          "defender_2": 24.00000000000375
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5160,
+            "output_tokens": 14,
+            "thinking_tokens": 4781,
+            "response_time": 102.82233691215515
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 68.95743322372437
+          },
+          "defender_2": {
+            "content": "{\"price\": 29.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 68.95749616622925
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 26,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 21.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 49400.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4445,
+            "output_tokens": 10,
+            "thinking_tokens": 4070,
+            "response_time": 97.01878499984741
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 69.57237124443054
+          },
+          "defender_2": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 69.57257008552551
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 27,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 27.75
+        },
+        "defender_2": {
+          "price": 27.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 59149.99999999999,
+        "defender_2": 68300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2999.9999999999995,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4715,
+            "output_tokens": 10,
+            "thinking_tokens": 4340,
+            "response_time": 100.80078673362732
+          },
+          "defender_1": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 70.18611788749695
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 70.27901792526245
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 28,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 19.5
+        },
+        "defender_2": {
+          "price": 25.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 41300.0,
+        "defender_2": 62900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 6180,
+            "output_tokens": 10,
+            "thinking_tokens": 5805,
+            "response_time": 114.63229274749756
+          },
+          "defender_1": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 70.74539613723755
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 71.00854992866516
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 29,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 26.25
+        },
+        "defender_2": {
+          "price": 25.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 65600.0,
+        "defender_2": 62900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4900,
+            "output_tokens": 10,
+            "thinking_tokens": 4525,
+            "response_time": 104.19030904769897
+          },
+          "defender_1": {
+            "content": "{\"price\": 26.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 71.41394519805908
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 71.61947631835938
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 30,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 18.75
+        },
+        "defender_2": {
+          "price": 25.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 38600.0,
+        "defender_2": 61100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4717,
+            "output_tokens": 14,
+            "thinking_tokens": 4338,
+            "response_time": 110.32752895355225
+          },
+          "defender_1": {
+            "content": "{\"price\": 18.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 72.23491263389587
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 72.75589489936829
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 31,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 18.75
+        },
+        "defender_2": {
+          "price": 21.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 38600.0,
+        "defender_2": 49400.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 6174,
+            "output_tokens": 14,
+            "thinking_tokens": 5795,
+            "response_time": 114.01476812362671
+          },
+          "defender_1": {
+            "content": "{\"price\": 18.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 75.09872722625732
+          },
+          "defender_2": {
+            "content": "{\"price\": 21.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 75.71394610404968
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 32,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 28.5
+        },
+        "defender_2": {
+          "price": 25.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 42950.0,
+        "defender_2": 61100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2100.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4941,
+            "output_tokens": 10,
+            "thinking_tokens": 4566,
+            "response_time": 108.32576084136963
+          },
+          "defender_1": {
+            "content": "{\"price\": 28.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 77.14770483970642
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 77.76321291923523
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 33,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 29.25
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 25400.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 1200.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4757,
+            "output_tokens": 10,
+            "thinking_tokens": 4382,
+            "response_time": 110.52986288070679
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 78.78550910949707
+          },
+          "defender_2": {
+            "content": "{\"price\": 29.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 79.39906477928162
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 34,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 28.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 53900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 2700.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5961,
+            "output_tokens": 10,
+            "thinking_tokens": 5586,
+            "response_time": 120.97589087486267
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 80.01580739021301
+          },
+          "defender_2": {
+            "content": "{\"price\": 28.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 80.63361096382141
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 35,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.0
+        },
+        "defender_2": {
+          "price": 29.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 61100.0,
+        "defender_2": 31399.999999999996
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 1499.9999999999998
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5852,
+            "output_tokens": 14,
+            "thinking_tokens": 5473,
+            "response_time": 116.76883697509766
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 97.59798979759216
+          },
+          "defender_2": {
+            "content": "{\"price\": 29.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 98.08030009269714
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 36,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 20.0
+        },
+        "defender_2": {
+          "price": 24.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 43100.0,
+        "defender_2": 57500.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4722,
+            "output_tokens": 10,
+            "thinking_tokens": 4347,
+            "response_time": 128.758526802063
+          },
+          "defender_1": {
+            "content": "{\"price\": 20.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 101.5215048789978
+          },
+          "defender_2": {
+            "content": "{\"price\": 24.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 102.13364601135254
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 37,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.88
+        },
+        "defender_2": {
+          "price": 27.75
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 64268.0,
+        "defender_2": 59149.99999999999
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 2999.9999999999995
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5020,
+            "output_tokens": 10,
+            "thinking_tokens": 4645,
+            "response_time": 136.33555483818054
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.88}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 103.0647222995758
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 103.56808876991272
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 38,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.0
+        },
+        "defender_2": {
+          "price": 19.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 61100.0,
+        "defender_2": 41300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 6359,
+            "output_tokens": 14,
+            "thinking_tokens": 5980,
+            "response_time": 145.76002407073975
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 104.18135190010071
+          },
+          "defender_2": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 104.79678988456726
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 39,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 24.0
+        },
+        "defender_2": {
+          "price": 24.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 57500.0,
+        "defender_2": 57500.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 6633,
+            "output_tokens": 14,
+            "thinking_tokens": 6254,
+            "response_time": 147.8081338405609
+          },
+          "defender_1": {
+            "content": "{\"price\": 24.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 105.29125618934631
+          },
+          "defender_2": {
+            "content": "{\"price\": 24.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 105.7043468952179
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 40,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 27.75
+        },
+        "defender_2": {
+          "price": 27.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 59149.99999999999,
+        "defender_2": 68300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2999.9999999999995,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5046,
+            "output_tokens": 10,
+            "thinking_tokens": 4671,
+            "response_time": 139.61368680000305
+          },
+          "defender_1": {
+            "content": "{\"price\": 27.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 108.89233613014221
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 109.50527787208557
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 41,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 18.75
+        },
+        "defender_2": {
+          "price": 27.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 38600.0,
+        "defender_2": 68300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4303,
+            "output_tokens": 10,
+            "thinking_tokens": 3928,
+            "response_time": 138.47258591651917
+          },
+          "defender_1": {
+            "content": "{\"price\": 18.75}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 373,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 110.82109093666077
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 110.97414493560791
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 42,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 27.0
+        },
+        "defender_2": {
+          "price": 20.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 68300.0,
+        "defender_2": 43100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 6412,
+            "output_tokens": 10,
+            "thinking_tokens": 6037,
+            "response_time": 151.9048011302948
+          },
+          "defender_1": {
+            "content": "{\"price\": 27.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 111.55392003059387
+          },
+          "defender_2": {
+            "content": "{\"price\": 20.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 112.17114591598511
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 43,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 28.5
+        },
+        "defender_2": {
+          "price": 24.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 42950.0,
+        "defender_2": 57500.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 2100.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4778,
+            "output_tokens": 10,
+            "thinking_tokens": 4403,
+            "response_time": 144.52534794807434
+          },
+          "defender_1": {
+            "content": "{\"price\": 28.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 114.6316909790039
+          },
+          "defender_2": {
+            "content": "{\"price\": 24.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 115.18388986587524
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 44,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 21.0
+        },
+        "defender_2": {
+          "price": 24.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 46700.0,
+        "defender_2": 57500.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5504,
+            "output_tokens": 10,
+            "thinking_tokens": 5129,
+            "response_time": 151.2902228832245
+          },
+          "defender_1": {
+            "content": "{\"price\": 21.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 115.65061616897583
+          },
+          "defender_2": {
+            "content": "{\"price\": 24.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 116.26579403877258
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 45,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 22.5
+        },
+        "defender_2": {
+          "price": 22.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 52100.0,
+        "defender_2": 52100.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5812,
+            "output_tokens": 10,
+            "thinking_tokens": 5437,
+            "response_time": 154.98012900352478
+          },
+          "defender_1": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 117.29055690765381
+          },
+          "defender_2": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 117.80450201034546
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 46,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 22.5
+        },
+        "defender_2": {
+          "price": 27.0
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 52100.0,
+        "defender_2": 68300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4877,
+            "output_tokens": 14,
+            "thinking_tokens": 4498,
+            "response_time": 152.5243809223175
+          },
+          "defender_1": {
+            "content": "{\"price\": 22.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 121.5875198841095
+          },
+          "defender_2": {
+            "content": "{\"price\": 27.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 122.20371699333191
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 47,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 28.8
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 36091.999999999985
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 1739.999999999999
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4574,
+            "output_tokens": 14,
+            "thinking_tokens": 4195,
+            "response_time": 150.06113815307617
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 129.3718729019165
+          },
+          "defender_2": {
+            "content": "{\"price\": 28.8}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 129.98504304885864
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 48,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.5
+        },
+        "defender_2": {
+          "price": 19.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 62900.0,
+        "defender_2": 41300.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 29.75\n}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 5737,
+            "output_tokens": 14,
+            "thinking_tokens": 5358,
+            "response_time": 169.60698199272156
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 136.94962096214294
+          },
+          "defender_2": {
+            "content": "{\"price\": 19.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 137.5638086795807
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 49,
+      "game_name": "salop",
+      "experiment_type": "structural_variations",
+      "condition_name": "few_players",
+      "challenger_model": "gemini_2_5_flash_thinking_medium",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 29.75
+        },
+        "defender_1": {
+          "price": 25.0
+        },
+        "defender_2": {
+          "price": 25.5
+        }
+      },
+      "payoffs": {
+        "challenger": -100.0,
+        "defender_1": 61100.0,
+        "defender_2": 62900.0
+      },
+      "game_data": {
+        "constants": {
+          "transport_cost": 1.5,
+          "reservation_price": 30,
+          "max_brand_utility": 40,
+          "outside_good_surplus": 10,
+          "marginal_cost": 8,
+          "fixed_cost": 100,
+          "market_size": 3600,
+          "circumference": 1.0,
+          "number_of_players": 3
+        },
+        "player_quantities": {
+          "challenger": 0,
+          "defender_1": 3600.0,
+          "defender_2": 3600.0
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 29.75}",
+            "model": "gemini_2_5_flash_thinking_medium",
+            "success": true,
+            "error": null,
+            "tokens_used": 4979,
+            "output_tokens": 10,
+            "thinking_tokens": 4604,
+            "response_time": 173.60969591140747
+          },
+          "defender_1": {
+            "content": "{\"price\": 25.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 138.9975962638855
+          },
+          "defender_2": {
+            "content": "{\"price\": 25.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 372,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 139.61297726631165
+          }
+        }
+      }
+    }
+  ]
+}

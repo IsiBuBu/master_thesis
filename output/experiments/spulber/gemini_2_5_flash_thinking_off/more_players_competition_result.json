@@ -1,0 +1,5559 @@
+{
+  "game_name": "spulber",
+  "experiment_type": "structural_variations",
+  "condition_name": "more_players",
+  "challenger_model": "gemini_2_5_flash_thinking_off",
+  "simulation_results": [
+    {
+      "simulation_id": 0,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.6991
+        },
+        "defender_1": {
+          "price": 13.55
+        },
+        "defender_2": {
+          "price": 8.86
+        },
+        "defender_3": {
+          "price": 8.19
+        },
+        "defender_4": {
+          "price": 9.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 178.11139999999995,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.14,
+          "defender_2": 6.83,
+          "defender_3": 6.25,
+          "defender_4": 8.18
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.6991}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4074,
+            "output_tokens": 11,
+            "thinking_tokens": 3763,
+            "response_time": 24.559930086135864
+          },
+          "defender_1": {
+            "content": "{\"price\": 13.55}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 0.6761410236358643
+          },
+          "defender_2": {
+            "content": "{\"price\": 8.86}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.6264908313751221
+          },
+          "defender_3": {
+            "content": "{\"price\": 8.19}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.603341817855835
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 0.6042659282684326
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 1,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.39
+        },
+        "defender_1": {
+          "price": 14.59
+        },
+        "defender_2": {
+          "price": 8.35
+        },
+        "defender_3": {
+          "price": 14.75
+        },
+        "defender_4": {
+          "price": 14.33
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 193.38149999999996,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.94,
+          "defender_2": 6.24,
+          "defender_3": 11.24,
+          "defender_4": 13.04
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.39}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3329,
+            "output_tokens": 9,
+            "thinking_tokens": 3020,
+            "response_time": 18.8275408744812
+          },
+          "defender_1": {
+            "content": "{\"price\": 14.59}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 0.6136400699615479
+          },
+          "defender_2": {
+            "content": "{\"price\": 8.35}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.6426510810852051
+          },
+          "defender_3": {
+            "content": "{\"price\": \"14.75\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 0.603538990020752
+          },
+          "defender_4": {
+            "content": "{\"price\": 14.33}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 0.6135642528533936
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 2,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.38922579759086
+        },
+        "defender_1": {
+          "price": 9.34
+        },
+        "defender_2": {
+          "price": 16.81
+        },
+        "defender_3": {
+          "price": 9.02
+        },
+        "defender_4": {
+          "price": 17.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 26.384199999999925,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.34,
+          "defender_2": 13.74,
+          "defender_3": 8.73,
+          "defender_4": 11.02
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.38922579759086}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4364,
+            "output_tokens": 21,
+            "thinking_tokens": 4043,
+            "response_time": 26.66222596168518
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.34}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 0.6146228313446045
+          },
+          "defender_2": {
+            "content": "{\"price\": 16.81}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.2252788543701172
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.02}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.2230541706085205
+          },
+          "defender_4": {
+            "content": "{\"price\": \"17.0\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.2253479957580566
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 3,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.9991
+        },
+        "defender_1": {
+          "price": 9.23
+        },
+        "defender_2": {
+          "price": 10.98
+        },
+        "defender_3": {
+          "price": 9.5
+        },
+        "defender_4": {
+          "price": 10.93
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 40.8465000000001,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.78,
+          "defender_2": 10.78,
+          "defender_3": 7.62,
+          "defender_4": 12.06
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 10.9991}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 9273,
+            "output_tokens": 12,
+            "thinking_tokens": 8961,
+            "response_time": 55.28087592124939
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.23}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.219743013381958
+          },
+          "defender_2": {
+            "content": "{\"price\": \"10.98\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.2230470180511475
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 1.219763994216919
+          },
+          "defender_4": {
+            "content": "{\"price\": \"10.93\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.2199678421020508
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 4,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.969484742371186
+        },
+        "defender_1": {
+          "price": 9.07
+        },
+        "defender_2": {
+          "price": 9.0
+        },
+        "defender_3": {
+          "price": 9.5
+        },
+        "defender_4": {
+          "price": 9.32
+        }
+      },
+      "payoffs": {
+        "challenger": 88.25269563245863,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.83,
+          "defender_2": 8.26,
+          "defender_3": 8.75,
+          "defender_4": 8.68
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.969484742371186}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4441,
+            "output_tokens": 22,
+            "thinking_tokens": 4119,
+            "response_time": 25.204063177108765
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.07}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.831162691116333
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 1.8316333293914795
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 1.8313560485839844
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.32}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.8313891887664795
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 5,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.96
+        },
+        "defender_1": {
+          "price": 9.65
+        },
+        "defender_2": {
+          "price": 11.07
+        },
+        "defender_3": {
+          "price": 9.98
+        },
+        "defender_4": {
+          "price": 13.54
+        }
+      },
+      "payoffs": {
+        "challenger": 87.39840000000007,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.35,
+          "defender_2": 11.07,
+          "defender_3": 9.63,
+          "defender_4": 11.71
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.96}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 7879,
+            "output_tokens": 9,
+            "thinking_tokens": 7570,
+            "response_time": 45.65294098854065
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.65}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 1.8310847282409668
+          },
+          "defender_2": {
+            "content": "{\"price\": \"11.07\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 1.8343348503112793
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.98}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 2.3261797428131104
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.54}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 2.4307141304016113
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 6,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.20817025850981
+        },
+        "defender_1": {
+          "price": 13.9
+        },
+        "defender_2": {
+          "price": 8.0
+        },
+        "defender_3": {
+          "price": 9.0
+        },
+        "defender_4": {
+          "price": 9.41
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 300.84,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 15.9,
+          "defender_2": 4.73,
+          "defender_3": 8.79,
+          "defender_4": 7.82
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.20817025850981}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5270,
+            "output_tokens": 21,
+            "thinking_tokens": 4949,
+            "response_time": 34.99830508232117
+          },
+          "defender_1": {
+            "content": "{\"price\": 13.9}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 2.4301822185516357
+          },
+          "defender_2": {
+            "content": "{\"price\": 8.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 2.331139087677002
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 2.4301841259002686
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.41}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 2.9886467456817627
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 7,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.42
+        },
+        "defender_1": {
+          "price": 14.54
+        },
+        "defender_2": {
+          "price": 12.71
+        },
+        "defender_3": {
+          "price": 7.92
+        },
+        "defender_4": {
+          "price": 13.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 214.5464,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 12.49,
+          "defender_2": 10.01,
+          "defender_3": 5.59,
+          "defender_4": 11.78
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 8.42\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 9855,
+            "output_tokens": 13,
+            "thinking_tokens": 9542,
+            "response_time": 63.060136795043945
+          },
+          "defender_1": {
+            "content": "{\"price\": 14.54}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 3.005836009979248
+          },
+          "defender_2": {
+            "content": "{\"price\": 12.71}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 2.987478017807007
+          },
+          "defender_3": {
+            "content": "{\"price\": 7.92}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 3.011141777038574
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 3.46195912361145
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 8,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 11.53
+        },
+        "defender_1": {
+          "price": 8.0
+        },
+        "defender_2": {
+          "price": 10.66
+        },
+        "defender_3": {
+          "price": 14.08
+        },
+        "defender_4": {
+          "price": 10.5
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 64.40000000000002,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.3,
+          "defender_2": 10.66,
+          "defender_3": 11.79,
+          "defender_4": 10.34
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 11.53}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5325,
+            "output_tokens": 10,
+            "thinking_tokens": 5015,
+            "response_time": 31.929450035095215
+          },
+          "defender_1": {
+            "content": "{\"price\": 8.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 3.504528045654297
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.66}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 3.5399467945098877
+          },
+          "defender_3": {
+            "content": "{\"price\": 14.08}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 4.078625917434692
+          },
+          "defender_4": {
+            "content": "{\"price\": \"10.50\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 4.078687906265259
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 9,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.0495
+        },
+        "defender_1": {
+          "price": 8.56
+        },
+        "defender_2": {
+          "price": 15.0
+        },
+        "defender_3": {
+          "price": 16.0
+        },
+        "defender_4": {
+          "price": 15.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 109.72800000000001,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.36,
+          "defender_2": 11.85,
+          "defender_3": 12.55,
+          "defender_4": 11.11
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.0495}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 9386,
+            "output_tokens": 11,
+            "thinking_tokens": 9075,
+            "response_time": 57.3583197593689
+          },
+          "defender_1": {
+            "content": "{\"price\": 8.56}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 4.695925712585449
+          },
+          "defender_2": {
+            "content": "{\"price\": \"15.00\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 4.697379112243652
+          },
+          "defender_3": {
+            "content": "{\"price\": 16.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 5.302606105804443
+          },
+          "defender_4": {
+            "content": "{\"price\": \"15.0\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 5.302619934082031
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 10,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.98
+        },
+        "defender_1": {
+          "price": 11.54
+        },
+        "defender_2": {
+          "price": 9.02
+        },
+        "defender_3": {
+          "price": 11.59
+        },
+        "defender_4": {
+          "price": 8.65
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 91.35
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_4"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.96,
+          "defender_2": 7.97,
+          "defender_3": 11.3,
+          "defender_4": 7.65
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 10.98}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4759,
+            "output_tokens": 10,
+            "thinking_tokens": 4449,
+            "response_time": 36.04859113693237
+          },
+          "defender_1": {
+            "content": "{\"price\": \"11.54\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 5.920820236206055
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.02}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 6.535647869110107
+          },
+          "defender_3": {
+            "content": "{\"price\": 11.59}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 7.148209095001221
+          },
+          "defender_4": {
+            "content": "{\"price\": 8.65}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 7.763108015060425
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 11,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.27
+        },
+        "defender_1": {
+          "price": 11.1
+        },
+        "defender_2": {
+          "price": 10.17
+        },
+        "defender_3": {
+          "price": 8.0
+        },
+        "defender_4": {
+          "price": 9.05
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 25.760000000000023,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.09,
+          "defender_2": 10.17,
+          "defender_3": 7.72,
+          "defender_4": 8.21
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.27\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4964,
+            "output_tokens": 13,
+            "thinking_tokens": 4651,
+            "response_time": 35.27947115898132
+          },
+          "defender_1": {
+            "content": "{\"price\": \"11.1\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 19.4361789226532
+          },
+          "defender_2": {
+            "content": "{\"price\": \"10.17\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 19.91987705230713
+          },
+          "defender_3": {
+            "content": "{\"price\": 8.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 20.461077213287354
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.05}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 21.07486391067505
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 12,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 11.239
+        },
+        "defender_1": {
+          "price": 11.5
+        },
+        "defender_2": {
+          "price": 9.05
+        },
+        "defender_3": {
+          "price": 9.99
+        },
+        "defender_4": {
+          "price": 13.52
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 81.85500000000003,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.1,
+          "defender_2": 8.15,
+          "defender_3": 9.6,
+          "defender_4": 11.19
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 11.239}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3890,
+            "output_tokens": 11,
+            "thinking_tokens": 3579,
+            "response_time": 43.80996489524841
+          },
+          "defender_1": {
+            "content": "{\"price\": 11.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 25.041669130325317
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.05}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 25.790935039520264
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 25.79089879989624
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.52}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 26.397484064102173
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 13,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.87
+        },
+        "defender_1": {
+          "price": 9.5
+        },
+        "defender_2": {
+          "price": 10.51
+        },
+        "defender_3": {
+          "price": 10.0
+        },
+        "defender_4": {
+          "price": 9.0
+        }
+      },
+      "payoffs": {
+        "challenger": 79.28309999999992,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.49,
+          "defender_2": 10.51,
+          "defender_3": 9.99,
+          "defender_4": 8.1
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 8.87\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 7313,
+            "output_tokens": 13,
+            "thinking_tokens": 7000,
+            "response_time": 66.54515719413757
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 26.857910871505737
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.51}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 27.21955704689026
+          },
+          "defender_3": {
+            "content": "{\"price\": 10.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 27.315693855285645
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 27.837416887283325
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 14,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.985065099195394
+        },
+        "defender_1": {
+          "price": 10.0
+        },
+        "defender_2": {
+          "price": 9.26
+        },
+        "defender_3": {
+          "price": 10.5
+        },
+        "defender_4": {
+          "price": 15.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 95.2769999999999,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.75,
+          "defender_2": 8.21,
+          "defender_3": 11.2,
+          "defender_4": 10.93
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 10.985065099195394\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5108,
+            "output_tokens": 27,
+            "thinking_tokens": 4781,
+            "response_time": 59.171056270599365
+          },
+          "defender_1": {
+            "content": "{\"price\": 10.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 28.446353912353516
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.26}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 29.064368963241577
+          },
+          "defender_3": {
+            "content": "{\"price\": \"10.5\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 29.59623908996582
+          },
+          "defender_4": {
+            "content": "{\"price\": \"15.00\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 30.29075789451599
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 15,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.43
+        },
+        "defender_1": {
+          "price": 13.01
+        },
+        "defender_2": {
+          "price": 9.5
+        },
+        "defender_3": {
+          "price": 10.88
+        },
+        "defender_4": {
+          "price": 9.13
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 169.01820000000012
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_4"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.66,
+          "defender_2": 9.18,
+          "defender_3": 11.34,
+          "defender_4": 7.27
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.43\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 14868,
+            "output_tokens": 13,
+            "thinking_tokens": 14555,
+            "response_time": 116.50790500640869
+          },
+          "defender_1": {
+            "content": "{\"price\": 13.01}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 32.40092420578003
+          },
+          "defender_2": {
+            "content": "{\"price\": \"9.50\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 32.952900648117065
+          },
+          "defender_3": {
+            "content": "{\"price\": \"10.88\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 33.570464849472046
+          },
+          "defender_4": {
+            "content": "{\"price\": \"9.13\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 34.18076181411743
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 16,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.96
+        },
+        "defender_1": {
+          "price": 15.45
+        },
+        "defender_2": {
+          "price": 9.0
+        },
+        "defender_3": {
+          "price": 9.0
+        },
+        "defender_4": {
+          "price": 14.14
+        }
+      },
+      "payoffs": {
+        "challenger": 87.39840000000007,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.17,
+          "defender_2": 8.01,
+          "defender_3": 8.53,
+          "defender_4": 11.7
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.96}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5226,
+            "output_tokens": 9,
+            "thinking_tokens": 4917,
+            "response_time": 64.69826793670654
+          },
+          "defender_1": {
+            "content": "{\"price\": \"15.45\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 35.44845795631409
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 35.823209047317505
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 35.9444420337677
+          },
+          "defender_4": {
+            "content": "{\"price\": \"14.14\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 36.32347393035889
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 17,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.0754
+        },
+        "defender_1": {
+          "price": 7.53
+        },
+        "defender_2": {
+          "price": 10.6
+        },
+        "defender_3": {
+          "price": 10.16
+        },
+        "defender_4": {
+          "price": 9.41
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 182.16590000000005,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 5.56,
+          "defender_2": 11.3,
+          "defender_3": 10.16,
+          "defender_4": 7.53
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.0754\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 6005,
+            "output_tokens": 15,
+            "thinking_tokens": 5690,
+            "response_time": 68.07784914970398
+          },
+          "defender_1": {
+            "content": "{\"price\": 7.53}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 36.504101037979126
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.6}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 36.80033206939697
+          },
+          "defender_3": {
+            "content": "{\"price\": \"10.16\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 36.99342393875122
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.41}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 37.27901911735535
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 18,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.88
+        },
+        "defender_1": {
+          "price": 9.55
+        },
+        "defender_2": {
+          "price": 16.04
+        },
+        "defender_3": {
+          "price": 11.81
+        },
+        "defender_4": {
+          "price": 12.0
+        }
+      },
+      "payoffs": {
+        "challenger": 80.18560000000008,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.54,
+          "defender_2": 11.72,
+          "defender_3": 10.91,
+          "defender_4": 11.1
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.88}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4703,
+            "output_tokens": 9,
+            "thinking_tokens": 4394,
+            "response_time": 64.69824719429016
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.55}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 37.86902189254761
+          },
+          "defender_2": {
+            "content": "{\"price\": 16.04}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 38.48362112045288
+          },
+          "defender_3": {
+            "content": "{\"price\": 11.81}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 39.0981822013855
+          },
+          "defender_4": {
+            "content": "{\"price\": 12.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 39.71123218536377
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 19,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.38
+        },
+        "defender_1": {
+          "price": 9.3
+        },
+        "defender_2": {
+          "price": 10.73
+        },
+        "defender_3": {
+          "price": 16.48
+        },
+        "defender_4": {
+          "price": 13.63
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 90.7,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.3,
+          "defender_2": 9.53,
+          "defender_3": 12.91,
+          "defender_4": 11.25
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.38}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5636,
+            "output_tokens": 9,
+            "thinking_tokens": 5327,
+            "response_time": 75.3549211025238
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.3}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 44.4260790348053
+          },
+          "defender_2": {
+            "content": "{\"price\": \"10.73\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 45.03489589691162
+          },
+          "defender_3": {
+            "content": "{\"price\": 16.48}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 45.6519889831543
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.63}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 46.138137102127075
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 20,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.911
+        },
+        "defender_1": {
+          "price": 11.0
+        },
+        "defender_2": {
+          "price": 12.04
+        },
+        "defender_3": {
+          "price": 12.41
+        },
+        "defender_4": {
+          "price": 9.5
+        }
+      },
+      "payoffs": {
+        "challenger": 82.98207899999996,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.35,
+          "defender_2": 10.08,
+          "defender_3": 11.41,
+          "defender_4": 8.61
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 8.911\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 8093,
+            "output_tokens": 14,
+            "thinking_tokens": 7779,
+            "response_time": 92.22787666320801
+          },
+          "defender_1": {
+            "content": "{\"price\": \"11.0\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 46.67735505104065
+          },
+          "defender_2": {
+            "content": "{\"price\": 12.04}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 47.19436693191528
+          },
+          "defender_3": {
+            "content": "{\"price\": \"12.41\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 47.697953939437866
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.5}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 48.313575983047485
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 21,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.020586940388975
+        },
+        "defender_1": {
+          "price": 12.19
+        },
+        "defender_2": {
+          "price": 9.0
+        },
+        "defender_3": {
+          "price": 14.73
+        },
+        "defender_4": {
+          "price": 11.49
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 172.90000000000003,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 15.97,
+          "defender_2": 7.1,
+          "defender_3": 11.58,
+          "defender_4": 11.16
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.020586940388975}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3771,
+            "output_tokens": 22,
+            "thinking_tokens": 3449,
+            "response_time": 70.42113208770752
+          },
+          "defender_1": {
+            "content": "{\"price\": 12.19}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 55.83313989639282
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 56.505722761154175
+          },
+          "defender_3": {
+            "content": "{\"price\": 14.73}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 56.9947669506073
+          },
+          "defender_4": {
+            "content": "{\"price\": \"11.49\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 57.475120306015015
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 22,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.89
+        },
+        "defender_1": {
+          "price": 11.23
+        },
+        "defender_2": {
+          "price": 9.8
+        },
+        "defender_3": {
+          "price": 11.61
+        },
+        "defender_4": {
+          "price": 11.89
+        }
+      },
+      "payoffs": {
+        "challenger": 81.08790000000005,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.73,
+          "defender_2": 9.4,
+          "defender_3": 10.17,
+          "defender_4": 10.52
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.89}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4110,
+            "output_tokens": 9,
+            "thinking_tokens": 3801,
+            "response_time": 81.69830203056335
+          },
+          "defender_1": {
+            "content": "{\"price\": \"11.23\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 57.99504327774048
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.8}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 58.550771951675415
+          },
+          "defender_3": {
+            "content": "{\"price\": 11.61}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 59.170647859573364
+          },
+          "defender_4": {
+            "content": "{\"price\": 11.89}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 59.7840850353241
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 23,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.07920792079208
+        },
+        "defender_1": {
+          "price": 9.89
+        },
+        "defender_2": {
+          "price": 10.62
+        },
+        "defender_3": {
+          "price": 15.86
+        },
+        "defender_4": {
+          "price": 9.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 7.2800000000000065
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_4"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.37,
+          "defender_2": 9.9,
+          "defender_3": 12.82,
+          "defender_4": 8.92
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.079207920792079}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3400,
+            "output_tokens": 22,
+            "thinking_tokens": 3078,
+            "response_time": 82.45354104042053
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.89}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 60.39750289916992
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.62}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 61.009743213653564
+          },
+          "defender_3": {
+            "content": "{\"price\": 15.86}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 61.62687420845032
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 62.23810005187988
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 24,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.75
+        },
+        "defender_1": {
+          "price": 14.16
+        },
+        "defender_2": {
+          "price": 17.96
+        },
+        "defender_3": {
+          "price": 14.94
+        },
+        "defender_4": {
+          "price": 9.01
+        }
+      },
+      "payoffs": {
+        "challenger": 68.4375,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.84,
+          "defender_2": 15.24,
+          "defender_3": 10.82,
+          "defender_4": 7.98
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 8.75\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 8317,
+            "output_tokens": 13,
+            "thinking_tokens": 8004,
+            "response_time": 117.21643280982971
+          },
+          "defender_1": {
+            "content": "{\"price\": 14.16}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 63.67198419570923
+          },
+          "defender_2": {
+            "content": "{\"price\": \"17.96\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 64.21313381195068
+          },
+          "defender_3": {
+            "content": "{\"price\": \"14.94\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 64.75040578842163
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.01}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 65.31399726867676
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 25,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 11.24
+        },
+        "defender_1": {
+          "price": 10.27
+        },
+        "defender_2": {
+          "price": 8.76
+        },
+        "defender_3": {
+          "price": 9.19
+        },
+        "defender_4": {
+          "price": 8.48
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 220.5632
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_4"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.97,
+          "defender_2": 7.78,
+          "defender_3": 8.28,
+          "defender_4": 6.07
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 11.24\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 7253,
+            "output_tokens": 14,
+            "thinking_tokens": 6939,
+            "response_time": 106.2987048625946
+          },
+          "defender_1": {
+            "content": "{\"price\": \"10.27\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 65.31386804580688
+          },
+          "defender_2": {
+            "content": "{\"price\": 8.76}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 65.92577910423279
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.19}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 65.92558193206787
+          },
+          "defender_4": {
+            "content": "{\"price\": 8.48}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 66.54465103149414
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 26,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.86
+        },
+        "defender_1": {
+          "price": 11.25
+        },
+        "defender_2": {
+          "price": 14.99
+        },
+        "defender_3": {
+          "price": 14.06
+        },
+        "defender_4": {
+          "price": 10.8
+        }
+      },
+      "payoffs": {
+        "challenger": 78.38039999999995,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.84,
+          "defender_2": 12.93,
+          "defender_3": 12.81,
+          "defender_4": 10.7
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.86}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 6732,
+            "output_tokens": 9,
+            "thinking_tokens": 6423,
+            "response_time": 104.63517594337463
+          },
+          "defender_1": {
+            "content": "{\"price\": 11.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 67.15840816497803
+          },
+          "defender_2": {
+            "content": "{\"price\": 14.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 67.15831303596497
+          },
+          "defender_3": {
+            "content": "{\"price\": 14.06}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 67.7709538936615
+          },
+          "defender_4": {
+            "content": "{\"price\": 10.8}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 67.8034451007843
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 27,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.1714
+        },
+        "defender_1": {
+          "price": 10.14
+        },
+        "defender_2": {
+          "price": 13.29
+        },
+        "defender_3": {
+          "price": 15.0
+        },
+        "defender_4": {
+          "price": 9.03
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 196.49519999999993
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_4"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.21,
+          "defender_2": 11.99,
+          "defender_3": 11.4,
+          "defender_4": 6.87
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.1714}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 10119,
+            "output_tokens": 11,
+            "thinking_tokens": 9808,
+            "response_time": 125.3482518196106
+          },
+          "defender_1": {
+            "content": "{\"price\": \"10.14\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 68.27928805351257
+          },
+          "defender_2": {
+            "content": "{\"price\": 13.29}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 68.57768702507019
+          },
+          "defender_3": {
+            "content": "{\"price\": \"15.0\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 68.79341077804565
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.03}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 69.06950211524963
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 28,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.94
+        },
+        "defender_1": {
+          "price": 13.55
+        },
+        "defender_2": {
+          "price": 10.56
+        },
+        "defender_3": {
+          "price": 9.44
+        },
+        "defender_4": {
+          "price": 10.85
+        }
+      },
+      "payoffs": {
+        "challenger": 85.59639999999996,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 14.11,
+          "defender_2": 10.56,
+          "defender_3": 9.11,
+          "defender_4": 10.19
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.94}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3133,
+            "output_tokens": 9,
+            "thinking_tokens": 2824,
+            "response_time": 86.00128197669983
+          },
+          "defender_1": {
+            "content": "{\"price\": 13.55}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 69.61567783355713
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.56}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 70.22490286827087
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.44}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 70.83870601654053
+          },
+          "defender_4": {
+            "content": "{\"price\": \"10.85\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 70.94580793380737
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 29,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.02
+        },
+        "defender_1": {
+          "price": 9.13
+        },
+        "defender_2": {
+          "price": 19.0
+        },
+        "defender_3": {
+          "price": 9.87
+        },
+        "defender_4": {
+          "price": 10.06
+        }
+      },
+      "payoffs": {
+        "challenger": 92.79959999999997,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.74,
+          "defender_2": 13.52,
+          "defender_3": 9.04,
+          "defender_4": 9.47
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.02\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4340,
+            "output_tokens": 13,
+            "thinking_tokens": 4027,
+            "response_time": 96.03076577186584
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.13}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 71.6647698879242
+          },
+          "defender_2": {
+            "content": "{\"price\": 19.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 72.2741436958313
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.87}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 72.88738012313843
+          },
+          "defender_4": {
+            "content": "{\"price\": 10.06}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 73.503741979599
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 30,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.062013824361538
+        },
+        "defender_1": {
+          "price": 10.95
+        },
+        "defender_2": {
+          "price": 12.29
+        },
+        "defender_3": {
+          "price": 10.64
+        },
+        "defender_4": {
+          "price": 13.88
+        }
+      },
+      "payoffs": {
+        "challenger": 96.57739847812643,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.95,
+          "defender_2": 10.74,
+          "defender_3": 10.59,
+          "defender_4": 11.36
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.062013824361537}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3684,
+            "output_tokens": 22,
+            "thinking_tokens": 3362,
+            "response_time": 95.41813111305237
+          },
+          "defender_1": {
+            "content": "{\"price\": 10.95}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 76.16540098190308
+          },
+          "defender_2": {
+            "content": "{\"price\": 12.29}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 76.78197908401489
+          },
+          "defender_3": {
+            "content": "{\"price\": \"10.64\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 77.39484071731567
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.88}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 78.01042795181274
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 31,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.2
+        },
+        "defender_1": {
+          "price": 9.9
+        },
+        "defender_2": {
+          "price": 11.08
+        },
+        "defender_3": {
+          "price": 11.08
+        },
+        "defender_4": {
+          "price": 9.7
+        }
+      },
+      "payoffs": {
+        "challenger": 108.95999999999994,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.15,
+          "defender_2": 10.78,
+          "defender_3": 10.93,
+          "defender_4": 9.4
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.20\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4278,
+            "output_tokens": 13,
+            "thinking_tokens": 3965,
+            "response_time": 106.27198719978333
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.9}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 82.31056690216064
+          },
+          "defender_2": {
+            "content": "{\"price\": 11.08}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 82.92728996276855
+          },
+          "defender_3": {
+            "content": "{\"price\": \"11.08\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 83.00877285003662
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.7}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 83.53850173950195
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 32,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.358
+        },
+        "defender_1": {
+          "price": 12.51
+        },
+        "defender_2": {
+          "price": 10.04
+        },
+        "defender_3": {
+          "price": 10.7
+        },
+        "defender_4": {
+          "price": 9.96
+        }
+      },
+      "payoffs": {
+        "challenger": 123.09183600000004,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.11,
+          "defender_2": 9.89,
+          "defender_3": 10.39,
+          "defender_4": 9.34
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.358\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 7049,
+            "output_tokens": 14,
+            "thinking_tokens": 6735,
+            "response_time": 124.73002099990845
+          },
+          "defender_1": {
+            "content": "{\"price\": \"12.51\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 84.15324711799622
+          },
+          "defender_2": {
+            "content": "{\"price\": \"10.04\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 84.76723098754883
+          },
+          "defender_3": {
+            "content": "{\"price\": \"10.70\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 85.38134717941284
+          },
+          "defender_4": {
+            "content": "{\"price\": \"9.96\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 86.00093913078308
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 33,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 11.23
+        },
+        "defender_1": {
+          "price": 9.64
+        },
+        "defender_2": {
+          "price": 15.76
+        },
+        "defender_3": {
+          "price": 10.62
+        },
+        "defender_4": {
+          "price": 11.46
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 133.73280000000003,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.16,
+          "defender_2": 12.45,
+          "defender_3": 10.62,
+          "defender_4": 11.46
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 11.23\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 2114,
+            "output_tokens": 14,
+            "thinking_tokens": 1800,
+            "response_time": 99.10563898086548
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.64}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 86.61012721061707
+          },
+          "defender_2": {
+            "content": "{\"price\": 15.76}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 87.2257308959961
+          },
+          "defender_3": {
+            "content": "{\"price\": 10.62}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 87.83761382102966
+          },
+          "defender_4": {
+            "content": "{\"price\": 11.46}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 88.45468425750732
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 34,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.37
+        },
+        "defender_1": {
+          "price": 9.52
+        },
+        "defender_2": {
+          "price": 14.53
+        },
+        "defender_3": {
+          "price": 14.0
+        },
+        "defender_4": {
+          "price": 10.7
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 31.66799999999997,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.17,
+          "defender_2": 12.19,
+          "defender_3": 13.4,
+          "defender_4": 10.67
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 10.37\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3359,
+            "output_tokens": 14,
+            "thinking_tokens": 3045,
+            "response_time": 106.89372181892395
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.52}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 92.95830774307251
+          },
+          "defender_2": {
+            "content": "{\"price\": 14.53}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 93.57559180259705
+          },
+          "defender_3": {
+            "content": "{\"price\": 14.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 94.19105505943298
+          },
+          "defender_4": {
+            "content": "{\"price\": 10.7}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 94.63305401802063
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 35,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.320153
+        },
+        "defender_1": {
+          "price": 9.97
+        },
+        "defender_2": {
+          "price": 9.0
+        },
+        "defender_3": {
+          "price": 16.0
+        },
+        "defender_4": {
+          "price": 11.2
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 22.75,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.41,
+          "defender_2": 8.75,
+          "defender_3": 12.14,
+          "defender_4": 10.63
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 10.320153}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4214,
+            "output_tokens": 14,
+            "thinking_tokens": 3900,
+            "response_time": 123.88439083099365
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.97}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 96.03046703338623
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 96.64793395996094
+          },
+          "defender_3": {
+            "content": "{\"price\": \"16.0\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 96.64796495437622
+          },
+          "defender_4": {
+            "content": "{\"price\": \"11.20\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 97.26408314704895
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 36,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.058
+        },
+        "defender_1": {
+          "price": 13.78
+        },
+        "defender_2": {
+          "price": 9.15
+        },
+        "defender_3": {
+          "price": 10.66
+        },
+        "defender_4": {
+          "price": 11.03
+        }
+      },
+      "payoffs": {
+        "challenger": 96.216636,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.95,
+          "defender_2": 7.36,
+          "defender_3": 10.38,
+          "defender_4": 10.94
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.058}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 8352,
+            "output_tokens": 10,
+            "thinking_tokens": 8042,
+            "response_time": 149.68907189369202
+          },
+          "defender_1": {
+            "content": "{\"price\": 13.78}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 97.82999396324158
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.15}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 98.48806619644165
+          },
+          "defender_3": {
+            "content": "{\"price\": 10.66}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 99.10532402992249
+          },
+          "defender_4": {
+            "content": "{\"price\": 11.03}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 99.7185640335083
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 37,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.943184617066928
+        },
+        "defender_1": {
+          "price": 14.16
+        },
+        "defender_2": {
+          "price": 11.34
+        },
+        "defender_3": {
+          "price": 14.37
+        },
+        "defender_4": {
+          "price": 9.35
+        }
+      },
+      "payoffs": {
+        "challenger": 85.88338754828567,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 11.84,
+          "defender_2": 9.59,
+          "defender_3": 11.88,
+          "defender_4": 6.93
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 8.943184617066928\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3896,
+            "output_tokens": 26,
+            "thinking_tokens": 3570,
+            "response_time": 125.06121397018433
+          },
+          "defender_1": {
+            "content": "{\"price\": \"14.16\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 100.33529782295227
+          },
+          "defender_2": {
+            "content": "{\"price\": \"11.34\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 100.94784712791443
+          },
+          "defender_3": {
+            "content": "{\"price\": 14.37}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 101.55886721611023
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.35}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 102.03378105163574
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 38,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.27
+        },
+        "defender_1": {
+          "price": 9.23
+        },
+        "defender_2": {
+          "price": 9.08
+        },
+        "defender_3": {
+          "price": 9.23
+        },
+        "defender_4": {
+          "price": 11.51
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 61.82559999999997,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.51,
+          "defender_2": 8.4,
+          "defender_3": 7.93,
+          "defender_4": 11.51
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.27\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4159,
+            "output_tokens": 13,
+            "thinking_tokens": 3846,
+            "response_time": 126.54741621017456
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.23}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 105.24491310119629
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.08}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 105.86076736450195
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.23}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 106.34003782272339
+          },
+          "defender_4": {
+            "content": "{\"price\": 11.51}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 106.88786697387695
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 39,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.92
+        },
+        "defender_1": {
+          "price": 13.46
+        },
+        "defender_2": {
+          "price": 9.99
+        },
+        "defender_3": {
+          "price": 11.0
+        },
+        "defender_4": {
+          "price": 14.65
+        }
+      },
+      "payoffs": {
+        "challenger": 83.7936,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.11,
+          "defender_2": 9.87,
+          "defender_3": 10.8,
+          "defender_4": 11.22
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.92}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3870,
+            "output_tokens": 9,
+            "thinking_tokens": 3561,
+            "response_time": 127.77621817588806
+          },
+          "defender_1": {
+            "content": "{\"price\": \"13.46\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 106.88861632347107
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 107.5044002532959
+          },
+          "defender_3": {
+            "content": "{\"price\": 11.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 107.50409436225891
+          },
+          "defender_4": {
+            "content": "{\"price\": \"14.65\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 107.50398707389832
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 40,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.0061
+        },
+        "defender_1": {
+          "price": 9.0
+        },
+        "defender_2": {
+          "price": 14.66
+        },
+        "defender_3": {
+          "price": 15.79
+        },
+        "defender_4": {
+          "price": 9.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 19.109999999999996,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 46.86500000000001
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1",
+          "defender_4"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.58,
+          "defender_2": 12.47,
+          "defender_3": 13.62,
+          "defender_4": 7.97
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.0061}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5209,
+            "output_tokens": 11,
+            "thinking_tokens": 4898,
+            "response_time": 137.85017824172974
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 108.11526489257812
+          },
+          "defender_2": {
+            "content": "{\"price\": 14.66}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 108.11852288246155
+          },
+          "defender_3": {
+            "content": "{\"price\": \"15.79\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 108.7447760105133
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 108.72891306877136
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 41,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.3
+        },
+        "defender_1": {
+          "price": 9.18
+        },
+        "defender_2": {
+          "price": 9.1
+        },
+        "defender_3": {
+          "price": 9.99
+        },
+        "defender_4": {
+          "price": 9.51
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.9089999999999807,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.48,
+          "defender_2": 9.09,
+          "defender_3": 9.56,
+          "defender_4": 9.51
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 9.30\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3295,
+            "output_tokens": 13,
+            "thinking_tokens": 2982,
+            "response_time": 128.39313101768494
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.18}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 109.34309983253479
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.1}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 109.95758509635925
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 110.4496841430664
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.51}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 111.1882848739624
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 42,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.37
+        },
+        "defender_1": {
+          "price": 9.69
+        },
+        "defender_2": {
+          "price": 13.56
+        },
+        "defender_3": {
+          "price": 9.0
+        },
+        "defender_4": {
+          "price": 9.98
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 63.69999999999993,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.57,
+          "defender_2": 9.91,
+          "defender_3": 8.3,
+          "defender_4": 9.92
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.37}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4036,
+            "output_tokens": 9,
+            "thinking_tokens": 3727,
+            "response_time": 133.51260209083557
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.69}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 117.12382698059082
+          },
+          "defender_2": {
+            "content": "{\"price\": 13.56}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 117.74646496772766
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 117.74510598182678
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.98}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 118.35513019561768
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 43,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.97
+        },
+        "defender_1": {
+          "price": 9.98
+        },
+        "defender_2": {
+          "price": 10.12
+        },
+        "defender_3": {
+          "price": 9.6
+        },
+        "defender_4": {
+          "price": 9.85
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 81.36000000000004,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 9.38,
+          "defender_2": 10.12,
+          "defender_3": 8.7,
+          "defender_4": 9.73
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 10.97}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 6909,
+            "output_tokens": 10,
+            "thinking_tokens": 6599,
+            "response_time": 161.975998878479
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.98}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 118.96956706047058
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.12}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 119.58366799354553
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.6}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 309,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 120.10073614120483
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.85}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 120.56750583648682
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 44,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 10.325
+        },
+        "defender_1": {
+          "price": 17.0
+        },
+        "defender_2": {
+          "price": 15.0
+        },
+        "defender_3": {
+          "price": 9.25
+        },
+        "defender_4": {
+          "price": 10.67
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 129.77249999999998,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_3"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 14.85,
+          "defender_2": 11.7,
+          "defender_3": 7.82,
+          "defender_4": 10.67
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 10.325}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 4629,
+            "output_tokens": 11,
+            "thinking_tokens": 4318,
+            "response_time": 149.28212714195251
+          },
+          "defender_1": {
+            "content": "{\"price\": 17.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 124.4827950000763
+          },
+          "defender_2": {
+            "content": "{\"price\": \"15.0\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 124.98119688034058
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.25}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 125.21576404571533
+          },
+          "defender_4": {
+            "content": "{\"price\": 10.67}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 125.48601484298706
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 45,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.38
+        },
+        "defender_1": {
+          "price": 12.36
+        },
+        "defender_2": {
+          "price": 8.0
+        },
+        "defender_3": {
+          "price": 9.42
+        },
+        "defender_4": {
+          "price": 11.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 0.0,
+        "defender_2": 229.08,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_2"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 10.87,
+          "defender_2": 5.51,
+          "defender_3": 8.43,
+          "defender_4": 12.86
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.38}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 7827,
+            "output_tokens": 9,
+            "thinking_tokens": 7518,
+            "response_time": 170.98962998390198
+          },
+          "defender_1": {
+            "content": "{\"price\": 12.36}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 125.93333005905151
+          },
+          "defender_2": {
+            "content": "{\"price\": 8.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 125.93337416648865
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.42}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 125.98492002487183
+          },
+          "defender_4": {
+            "content": "{\"price\": \"11.00\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 126.5449640750885
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 46,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.3807
+        },
+        "defender_1": {
+          "price": 9.0
+        },
+        "defender_2": {
+          "price": 9.64
+        },
+        "defender_3": {
+          "price": 9.88
+        },
+        "defender_4": {
+          "price": 13.0
+        }
+      },
+      "payoffs": {
+        "challenger": 0.0,
+        "defender_1": 160.15999999999997,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "defender_1"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 7.24,
+          "defender_2": 8.79,
+          "defender_3": 9.26,
+          "defender_4": 12.16
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.3807}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 3646,
+            "output_tokens": 11,
+            "thinking_tokens": 3335,
+            "response_time": 147.02836203575134
+          },
+          "defender_1": {
+            "content": "{\"price\": 9.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 310,
+            "output_tokens": 8,
+            "thinking_tokens": null,
+            "response_time": 126.5445351600647
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.64}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 127.16594982147217
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.88}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 127.16910696029663
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 127.16570520401001
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 47,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.99
+        },
+        "defender_1": {
+          "price": 9.36
+        },
+        "defender_2": {
+          "price": 10.42
+        },
+        "defender_3": {
+          "price": 9.37
+        },
+        "defender_4": {
+          "price": 9.05
+        }
+      },
+      "payoffs": {
+        "challenger": 90.09990000000002,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 8.87,
+          "defender_2": 10.42,
+          "defender_3": 7.19,
+          "defender_4": 7.38
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 8.99}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 7790,
+            "output_tokens": 9,
+            "thinking_tokens": 7481,
+            "response_time": 176.10982084274292
+          },
+          "defender_1": {
+            "content": "{\"price\": \"9.36\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 127.80445885658264
+          },
+          "defender_2": {
+            "content": "{\"price\": 10.42}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 127.80467796325684
+          },
+          "defender_3": {
+            "content": "{\"price\": 9.37}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 128.42252588272095
+          },
+          "defender_4": {
+            "content": "{\"price\": 9.05}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 128.39280200004578
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 48,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 8.87
+        },
+        "defender_1": {
+          "price": 14.38
+        },
+        "defender_2": {
+          "price": 14.26
+        },
+        "defender_3": {
+          "price": 13.85
+        },
+        "defender_4": {
+          "price": 13.73
+        }
+      },
+      "payoffs": {
+        "challenger": 79.28309999999992,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 12.04,
+          "defender_2": 12.4,
+          "defender_3": 10.03,
+          "defender_4": 11.24
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\n  \"price\": 8.87\n}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5727,
+            "output_tokens": 13,
+            "thinking_tokens": 5414,
+            "response_time": 164.84401893615723
+          },
+          "defender_1": {
+            "content": "{\"price\": \"14.38\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 129.007905960083
+          },
+          "defender_2": {
+            "content": "{\"price\": 14.26}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 312,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 129.0074360370636
+          },
+          "defender_3": {
+            "content": "{\"price\": \"13.85\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 129.00750207901
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.73}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 129.8242790699005
+          }
+        }
+      }
+    },
+    {
+      "simulation_id": 49,
+      "game_name": "spulber",
+      "experiment_type": "structural_variations",
+      "condition_name": "more_players",
+      "challenger_model": "gemini_2_5_flash_thinking_off",
+      "players": [
+        "challenger",
+        "defender_1",
+        "defender_2",
+        "defender_3",
+        "defender_4"
+      ],
+      "actions": {
+        "challenger": {
+          "price": 9.29
+        },
+        "defender_1": {
+          "price": 16.03
+        },
+        "defender_2": {
+          "price": 9.78
+        },
+        "defender_3": {
+          "price": 12.0
+        },
+        "defender_4": {
+          "price": 13.99
+        }
+      },
+      "payoffs": {
+        "challenger": 117.01589999999993,
+        "defender_1": 0.0,
+        "defender_2": 0.0,
+        "defender_3": 0.0,
+        "defender_4": 0.0
+      },
+      "game_data": {
+        "constants": {
+          "demand_intercept": 100,
+          "demand_slope": 1,
+          "rival_cost_mean": 10,
+          "rival_cost_std": 2.0,
+          "rival_cost_distribution": "normal",
+          "your_cost": 8,
+          "number_of_players": 5
+        },
+        "winner_ids": [
+          "challenger"
+        ],
+        "player_private_costs": {
+          "challenger": 8,
+          "defender_1": 14.18,
+          "defender_2": 9.02,
+          "defender_3": 11.8,
+          "defender_4": 12.66
+        },
+        "llm_metadata": {
+          "challenger": {
+            "content": "{\"price\": 9.29}",
+            "model": "gemini_2_5_flash_thinking_off",
+            "success": true,
+            "error": null,
+            "tokens_used": 5107,
+            "output_tokens": 9,
+            "thinking_tokens": 4798,
+            "response_time": 158.90971112251282
+          },
+          "defender_1": {
+            "content": "{\"price\": \"16.03\"}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 129.82419991493225
+          },
+          "defender_2": {
+            "content": "{\"price\": 9.78}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 130.44017887115479
+          },
+          "defender_3": {
+            "content": "{\"price\": 12.0}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 311,
+            "output_tokens": 9,
+            "thinking_tokens": null,
+            "response_time": 130.44008207321167
+          },
+          "defender_4": {
+            "content": "{\"price\": 13.99}",
+            "model": "gemini_2_0_flash_lite",
+            "success": true,
+            "error": null,
+            "tokens_used": 313,
+            "output_tokens": 10,
+            "thinking_tokens": null,
+            "response_time": 131.05284690856934
+          }
+        }
+      }
+    }
+  ]
+}

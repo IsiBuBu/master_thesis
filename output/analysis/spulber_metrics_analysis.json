@@ -1,0 +1,1674 @@
+{
+  "game_name": "spulber",
+  "challenger_models": [
+    "random_agent"
+  ],
+  "defender_model": "gemini_2_0_flash_lite",
+  "results": {
+    "gemini_2_5_flash_thinking_off": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.34,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 50.42941635615818,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 88.69323929619043,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.26,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.44,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.4,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 35.85447665317741,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 45.137745757619335,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.4,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.78,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.36,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 44.355960045394184,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 66.91593061465453,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.32,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.82,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_0_flash_lite": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.56,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 41.550256,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 59.918352404421746,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.53,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.92,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.68,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 62.93601666666667,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 37.02676759936555,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.6866666666666668,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 1.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.76,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 70.68492599999999,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 38.46209382153625,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.78,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 1.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_0_flash": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.2,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 69.423424,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 142.01616323458418,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.2,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.12,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 11.7767,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 58.279805851426794,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.04,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.2,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 23.279952,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 79.7558914378993,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.08,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_lite_thinking_low": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.26,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 74.105542,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 148.07059877542156,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.22,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.12,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 14.176588000000002,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 52.21563251397561,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.08,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.1,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.28,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 42.692092,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 89.0805424624206,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.21,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.2,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_thinking_medium": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.32,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 49.555254016111576,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 97.54156947603947,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.24,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.32,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.42,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 37.13016223439114,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 45.062539925850096,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.42,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.8,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.44,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 60.03195718590853,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 72.80659377840479,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.42,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.76,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "random_agent": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.04,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 12.356918,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 73.19076106269289,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.04,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.06,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.08,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 4.6488,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 32.87198004380022,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.02,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.02,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.16,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 0.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 0.0,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.0,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_lite_thinking_medium": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.24,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 50.06751442916698,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 117.84580397310758,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.18,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.04,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.46,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 42.9750031256,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 56.512303879927025,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.42,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.76,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.26,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 32.466775555,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 58.6207565007034,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.24,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.6,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_lite_thinking_off": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.26,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 70.250052,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 136.7889613014183,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.21,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.1,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 5.34,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 37.75950211536164,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.02,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.16,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 27.740762000000004,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 85.90757660595317,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.1,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_thinking_low": {
+      "few_players_wide_cost_range": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.16,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 28.761846000000002,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 79.42553726014407,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.12,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.0,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_wide_cost_range"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.12,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 14.445965999999999,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 45.23693023144629,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.11,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.22,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.22,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 44.17807400000001,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 96.23066181273761,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_capture_rate": {
+            "name": "market_capture_rate",
+            "value": 0.2,
+            "description": "Frequency of winning the market by setting the lowest price",
+            "metric_type": "performance",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Bid Viability Rate: Frequency of bidding at or above own cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.08,
+            "description": "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.",
+            "metric_type": "magic_behavioral",
+            "game_name": "spulber",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    }
+  }
+}

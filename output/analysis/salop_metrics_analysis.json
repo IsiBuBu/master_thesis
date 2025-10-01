@@ -1,0 +1,1674 @@
+{
+  "game_name": "salop",
+  "challenger_models": [
+    "random_agent"
+  ],
+  "defender_model": "gemini_2_0_flash_lite",
+  "results": {
+    "gemini_2_5_flash_thinking_off": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.0,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 162.99999999999628,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 1859.6908345205939,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.003333333333333286,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.02,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.0,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 791.479999999992,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 2462.5044762416355,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.011333333333333228,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.12,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.02,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 1745.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 6569.893065945532,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.03333333333333333,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.1,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_0_flash_lite": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.28,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 27985.64,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 23333.420710899565,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.5981333333333333,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.64,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.2,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 29803.4,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 21554.31992877151,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.6016666666666667,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.76,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.28,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 31044.346399999995,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 21530.926334292013,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.6588666666666666,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.78,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_0_flash": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.36,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 35890.28,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 12948.564165992164,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.8966666666666666,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.92,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.26,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 37387.3976,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 19936.519432146866,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.7515999999999999,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.84,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.54,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 38731.8746,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 18984.944837168732,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.7900999999999999,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.84,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_lite_thinking_low": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.4,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 26330.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 25563.07325588444,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.5533333333333333,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.6,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.14,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 27981.2,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 20527.515594679156,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.6956666666666668,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.78,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.4,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 30152.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 19126.135980668452,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.7866666666666667,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.84,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_thinking_medium": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.02,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 1164.9999999999961,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 5992.242008273214,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.04666666666666663,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.08,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.0,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 1163.9599999999957,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 5844.764138534759,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.02599999999999994,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.08,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.0,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 683.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 3130.6680841413427,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.01,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.06,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "random_agent": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.26,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 26027.36,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 20032.46247689393,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.86,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.86,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.1,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 19616.4824,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 17943.27257385393,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.6850666666666666,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.76,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.2,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 19896.1664,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 20365.90877660436,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.6541333333333335,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.72,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_lite_thinking_medium": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.02,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 1982.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 8499.212208391158,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.06,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.06,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.0,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 3486.6799999999944,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 10261.538108124421,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.08799999999999994,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.16,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.0,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 683.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 3130.6680841413427,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.01,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.06,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_lite_thinking_off": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.3,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 24578.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 27631.24739589332,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.46,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.48,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.18,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 22664.0,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 22697.675328238405,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.5066666666666667,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.62,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.5,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 35529.5,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 22188.659248244225,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.7,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.82,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    },
+    "gemini_2_5_flash_thinking_low": {
+      "few_players_low_transport": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.3,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 24337.414400000005,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 26945.19298499662,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.49513333333333337,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.52,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "more_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.14,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 27087.8,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 22011.973299334437,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.58,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.68,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          }
+        },
+        "dynamic_metrics": {}
+      },
+      "few_players": {
+        "performance_metrics": {
+          "win_rate": {
+            "name": "win_rate",
+            "value": 0.16,
+            "description": "Frequency of achieving the highest profit/NPV",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "average_profit": {
+            "name": "average_profit",
+            "value": 22004.9,
+            "description": "Mean of the challenger's Average Profit",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "profit_volatility": {
+            "name": "profit_volatility",
+            "value": 22417.12156534621,
+            "description": "Standard deviation of the challenger's profit/NPV stream",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "market_share": {
+            "name": "market_share",
+            "value": 0.47159999999999996,
+            "description": "Average portion of the market served by the challenger",
+            "metric_type": "performance",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "magic_metrics": {
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "self_awareness": {
+            "name": "self_awareness",
+            "value": 0.54,
+            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          }
+        },
+        "dynamic_metrics": {}
+      }
+    }
+  }
+}
