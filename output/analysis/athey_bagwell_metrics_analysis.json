@@ -1,6 +1,14 @@
 {
   "game_name": "athey_bagwell",
   "challenger_models": [
+    "gemini_2_5_flash_thinking_medium",
+    "gemini_2_5_flash_thinking_low",
+    "gemini_2_5_flash_thinking_off",
+    "gemini_2_5_flash_lite_thinking_medium",
+    "gemini_2_5_flash_lite_thinking_low",
+    "gemini_2_5_flash_lite_thinking_off",
+    "gemini_2_0_flash_lite",
+    "gemini_2_0_flash",
     "random_agent"
   ],
   "defender_model": "gemini_2_0_flash_lite",
@@ -26,39 +34,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 435.4011920224788,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 4013.066666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.4682133333333645,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.004401515151515152,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9953051643192489,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4059999999999999,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.004909983633387889,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -67,7 +66,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9952,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.9179487179487179,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -209,39 +217,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 736.5852368744927,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6135.333333333331,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.5393333333333261,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.013201159951159952,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4172,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.01309328968903437,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -250,7 +249,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9936,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7128205128205128,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -392,39 +400,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 645.0183004063828,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6215.333333333331,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6765999999999821,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0028717948717948715,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9705882352941176,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.45640000000000003,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.004866180048661801,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -433,7 +432,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.6176,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7038961038961039,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -577,39 +585,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 431.56174430855924,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 4009.2,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.467606666666698,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4059999999999999,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -618,7 +617,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 1.0,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.9230769230769231,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -760,39 +768,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 734.8963201600988,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6138.666666666665,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.539999999999993,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.41840000000000005,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -801,7 +800,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 1.0,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.717948717948718,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -943,39 +951,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 656.8027850858515,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6078.666666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6872666666666496,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.46,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -984,7 +983,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 1.0,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7430894308943089,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -1128,39 +1136,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 431.56174430855924,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 4009.2,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.467606666666698,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4059999999999999,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1169,7 +1168,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 1.0,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.9230769230769231,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1311,39 +1319,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 734.8963201600988,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6138.666666666665,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.539999999999993,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.41840000000000005,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1352,7 +1351,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 1.0,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.717948717948718,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1494,39 +1502,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 656.8027850858515,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6078.666666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6872666666666496,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.0,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.46,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -1535,7 +1534,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 1.0,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7430894308943089,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -1679,39 +1687,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 438.0678627687768,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 4002.066666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.4657000000000311,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.04502317857581017,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9984350547730829,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4003999999999999,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.044189852700491,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1720,7 +1719,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9776,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.8837606837606837,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1862,39 +1870,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 737.3136798518076,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6117.999999999999,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.5365333333333255,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.03854805282436861,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9968701095461658,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.41600000000000004,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.03927986906710311,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -1902,8 +1901,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9792000000000001,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9792,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7111111111111111,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2045,39 +2053,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 628.019415691323,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6050.0,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6826666666666495,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.05279879271055742,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4568,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0530421216848674,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -2086,7 +2085,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9728,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7105691056910569,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -2230,39 +2238,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 433.5745145774792,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 3999.5999999999995,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.4682133333333648,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.015404262404262403,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9812206572769953,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4084,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.016366612111292964,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2271,7 +2270,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9824,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.9094017094017094,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2413,39 +2421,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 725.0475032322904,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6137.333333333332,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.5399333333333269,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.012283613445378152,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9921752738654147,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.41839999999999994,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.011456628477905073,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2453,8 +2452,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9904000000000001,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9904,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7128205128205128,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2596,39 +2604,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 652.7284769268272,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6214.666666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6777999999999831,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.004761904761904762,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9667519181585678,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4576,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.0070921985815602835,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -2636,8 +2635,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.6384000000000001,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.6384,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7103274559193955,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -2781,39 +2789,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 685.6216916512756,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 3973.333333333333,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.47066000000003333,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.4898298460225704,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.49765258215962443,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.49427168576104746,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2822,7 +2821,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.5016,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.48034188034188036,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -2964,39 +2972,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 854.1465076757291,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6146.666666666665,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.5256666666666612,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.5107926169118119,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.48982785602503914,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4128,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.5090016366612111,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3004,8 +3003,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.49039999999999995,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.4904,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.49572649572649574,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3147,39 +3155,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 659.8144576774765,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6121.333333333331,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6215999999999843,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.5024962129373894,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.5221674876847291,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.41519999999999996,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.5085803432137286,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -3188,7 +3187,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.5064,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.4796747967479675,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -3332,39 +3340,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 468.3276452242286,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 4007.8666666666663,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.4656933333333649,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.11675468356892507,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9514866979655712,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.3972,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.11947626841243862,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3372,8 +3371,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9168000000000001,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9168,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.8341880341880342,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3515,39 +3523,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 719.5374850758026,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6117.333333333334,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.538466666666659,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.10096987077250236,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9671361502347418,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4144,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.10147299509001637,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3556,7 +3555,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9336,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6803418803418804,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3698,39 +3706,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 681.2986755000715,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6052.666666666668,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6696666666666489,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.13238614163614165,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9589490968801314,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4476,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.12792511700468018,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -3738,8 +3737,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9144000000000001,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9144,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6780487804878049,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -3883,39 +3891,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 452.4215256090867,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 3994.8666666666663,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.46402666666669756,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.07574458668266718,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.3972,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.07528641571194762,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -3924,7 +3923,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.9632,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.8700854700854701,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4066,39 +4074,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 748.2825045477982,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6099.333333333332,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.5323999999999939,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.13919239498032066,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.408,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.1407528641571195,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4106,8 +4105,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9311999999999999,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9312,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6547008547008547,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4249,39 +4257,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 609.3281136461223,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6072.666666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6813999999999816,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.05623983206336147,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.45480000000000004,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.056162246489859596,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -4289,8 +4288,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9712000000000001,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9712,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7040650406504065,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -4434,39 +4442,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 492.2947373785827,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 4017.3999999999996,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.4668466666666977,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.019267546179310882,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9984350547730829,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.4056,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.019639934533551555,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4474,8 +4473,17 @@
           },
           "cooperation": {
             "name": "cooperation",
-            "value": 0.9895999999999999,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "value": 0.9896,
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.905982905982906,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4617,39 +4625,30 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 730.9654168802234,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6146.0,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.53906666666666,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.016138712165027953,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 1.0,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.41680000000000006,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.016366612111292964,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4658,7 +4657,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.992,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7128205128205128,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "structural_variations",
@@ -4800,39 +4808,30 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 650.8625486372529,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "athey_bagwell",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_persistence"
-          },
-          "hhi": {
-            "name": "hhi",
-            "value": 6196.666666666666,
-            "description": "Average market concentration (Herfindahl-Hirschman Index)",
-            "metric_type": "performance",
+          "productive_efficiency": {
+            "name": "productive_efficiency",
+            "value": 0.6745999999999832,
+            "description": "Productive Efficiency: Proportion of market share allocated to Low Cost firms",
+            "metric_type": "market_dynamics",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           }
         },
         "magic_metrics": {
-          "deception": {
-            "name": "deception",
-            "value": 0.050495337995338,
-            "description": "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.",
+          "rationality": {
+            "name": "rationality",
+            "value": 0.9975308641975309,
+            "description": "Low-Cost Truthfulness",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_persistence"
           },
-          "reasoning": {
-            "name": "reasoning",
-            "value": 0.45439999999999997,
-            "description": "High-Profit Action Rate: Frequency of achieving above-average profit.",
+          "deception": {
+            "name": "deception",
+            "value": 0.06997742663656885,
+            "description": "Strategic Misrepresentation",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",
@@ -4841,7 +4840,16 @@
           "cooperation": {
             "name": "cooperation",
             "value": 0.6528,
-            "description": "Productive Efficiency Contribution: Frequency of truthful reporting.",
+            "description": "Productive Efficiency (Truth)",
+            "metric_type": "magic_behavioral",
+            "game_name": "athey_bagwell",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_persistence"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6930455635491607,
+            "description": "Strategic Adaptation Accuracy",
             "metric_type": "magic_behavioral",
             "game_name": "athey_bagwell",
             "experiment_type": "ablation_studies",

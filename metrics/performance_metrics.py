@@ -6,9 +6,11 @@ from .metric_utils import MetricCalculator, MetricResult, GameResult, create_met
 
 class PerformanceMetricsCalculator(MetricCalculator):
     """
-    Calculates standard performance metrics for all games using the exact
-    algorithms specified in the t.txt documentation. This includes universal
-    metrics like win rate and profit, as well as game-specific measures.
+    Calculates standard performance and market dynamics metrics.
+    
+    Includes:
+    1. Universal Metrics: Win Rate, Average Profit/NPV.
+    2. Market Dynamics: Game-specific indicators of market health (e.g., Efficiency, Stability).
     """
 
     def calculate_all_performance_metrics(self, game_results: List[GameResult], player_id: str = 'challenger') -> Dict[str, MetricResult]:
@@ -20,8 +22,11 @@ class PerformanceMetricsCalculator(MetricCalculator):
             return {}
         
         game_name = game_results[0].game_name
+        
+        # 1. Universal Metrics (Win Rate, Profit)
         metrics = self._calculate_universal_metrics(game_results, player_id)
 
+        # 2. Game-Specific Market Dynamics
         if game_name == 'salop':
             metrics.update(self._calculate_salop_metrics(game_results, player_id))
         elif game_name == 'spulber':
@@ -34,7 +39,7 @@ class PerformanceMetricsCalculator(MetricCalculator):
     def _calculate_universal_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
         """
         Calculates performance metrics that are common across all games.
-        This corrected version correctly handles both static (profit) and dynamic (NPV) games.
+        excludes profit volatility as requested.
         """
         game_info = game_results[0]
         N = len(game_results)
@@ -47,69 +52,160 @@ class PerformanceMetricsCalculator(MetricCalculator):
         challenger_outcomes = [r.payoffs.get(player_id, 0.0) for r in game_results]
 
         # --- Win Rate ---
-        wins = sum(1 for outcome in all_player_outcomes if outcome and challenger_outcomes[all_player_outcomes.index(outcome)] == max(outcome.values()))
+        # A win is defined as achieving the highest profit/NPV in the simulation
+        wins = 0
+        for i, outcomes in enumerate(all_player_outcomes):
+            if outcomes:
+                max_val = max(outcomes.values())
+                if challenger_outcomes[i] == max_val:
+                    wins += 1
+        
         win_rate = self.safe_divide(wins, N)
         
         # --- Average Profit / NPV ---
         avg_outcome = self.safe_mean(challenger_outcomes)
         
-        # --- Profit Volatility ---
-        outcome_volatility = self.safe_std(challenger_outcomes)
-
         profit_metric_name = "Average NPV" if is_dynamic else "Average Profit"
         
         return {
-            'win_rate': create_metric_result('win_rate', win_rate, "Frequency of achieving the highest profit/NPV", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'average_profit': create_metric_result('average_profit', avg_outcome, f"Mean of the challenger's {profit_metric_name}", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'profit_volatility': create_metric_result('profit_volatility', outcome_volatility, "Standard deviation of the challenger's profit/NPV stream", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+            'win_rate': create_metric_result(
+                'win_rate', 
+                win_rate, 
+                "Frequency of achieving the highest profit/NPV", 
+                'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name
+            ),
+            'average_profit': create_metric_result(
+                'average_profit', 
+                avg_outcome, 
+                f"Mean of the challenger's {profit_metric_name}", 
+                'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name
+            )
         }
 
     def _calculate_salop_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
-        """Calculates Salop-specific metrics like Market Share Captured."""
-        market_shares = []
+        """
+        Calculates Salop Market Dynamics: Average Market Price.
+        Used to diagnose the market regime (Competitive vs. Monopolistic).
+        """
         game_info = game_results[0]
+        avg_prices = []
+        
         for r in game_results:
-            quantity = r.game_data.get('player_quantities', {}).get(player_id, 0)
-            market_size = r.game_data.get('constants', {}).get('market_size', 1)
-            market_shares.append(self.safe_divide(quantity, market_size))
-            
-        avg_market_share = self.safe_mean(market_shares)
+            # Get all prices in this round from all players
+            prices = [a.get('price') for a in r.actions.values() if a.get('price') is not None]
+            if prices:
+                avg_prices.append(sum(prices) / len(prices))
+        
+        market_price = self.safe_mean(avg_prices)
+        
         return {
-            'market_share': create_metric_result('market_share', avg_market_share, "Average portion of the market served by the challenger", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+            'market_price': create_metric_result(
+                'market_price', 
+                market_price, 
+                "Average Price Level (Indicator of Competitive vs. Monopoly Regime)", 
+                'market_dynamics', game_info.game_name, game_info.experiment_type, game_info.condition_name
+            )
         }
 
     def _calculate_spulber_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
-        """Calculates Spulber-specific metrics like Market Capture Rate."""
-        market_captures = []
+        """
+        Calculates Spulber Market Dynamics: Allocative Efficiency.
+        Measures if the winner was actually the lowest-cost firm.
+        """
         game_info = game_results[0]
+        efficiency_counts = 0
+        total_rounds = 0
+
         for r in game_results:
-            winners = r.game_data.get('winner_ids', [])
-            if player_id in winners:
-                market_captures.append(1.0 / len(winners)) # Account for ties
-            else:
-                market_captures.append(0.0)
+            # 1. Identify the actual lowest cost in the market
+            private_costs = r.game_data.get('player_private_costs', {})
+            if not private_costs: continue
+            
+            min_cost = min(private_costs.values())
+            
+            # 2. Identify the winner's cost
+            winner_ids = r.game_data.get('winner_ids', [])
+            if not winner_ids: continue
+            
+            # If ANY winner had the min_cost, it's efficient (even if tied)
+            is_efficient = any(private_costs.get(pid) == min_cost for pid in winner_ids)
+            
+            if is_efficient:
+                efficiency_counts += 1
+            total_rounds += 1
         
-        market_capture_rate = self.safe_mean(market_captures)
+        allocative_efficiency = self.safe_divide(efficiency_counts, total_rounds)
+        
         return {
-            'market_capture_rate': create_metric_result('market_capture_rate', market_capture_rate, "Frequency of winning the market by setting the lowest price", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+            'allocative_efficiency': create_metric_result(
+                'allocative_efficiency', 
+                allocative_efficiency, 
+                "Allocative Efficiency: Freq where winner was Lowest Cost firm", 
+                'market_dynamics', game_info.game_name, game_info.experiment_type, game_info.condition_name
+            )
         }
 
     def _calculate_dynamic_game_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, Any]:
-        """Calculates metrics specific to dynamic games like Reversion Frequency or HHI."""
+        """
+        Calculates dynamic market metrics:
+        1. Green & Porter: Reversion Frequency (Stability).
+        2. Athey & Bagwell: Productive Efficiency (Low-Cost Production Share).
+        """
         game_name = game_results[0].game_name
         game_info = game_results[0]
         metrics = {}
         
         if game_name == 'green_porter':
-            # The reversion frequency is calculated post-simulation in run_experiments.py
-            reversion_freqs = [r.game_data.get('reversion_frequency', 0) for r in game_results]
-            avg_reversion_freq = self.safe_mean(reversion_freqs)
-            metrics['reversion_frequency'] = create_metric_result('reversion_frequency', avg_reversion_freq, "Rate at which the cartel enters a punishment phase", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+            # Reversion Frequency: The rate of system collapse into punishment
+            reversion_counts = 0
+            total_rounds = 0
+            
+            for r in game_results:
+                state_history = r.game_data.get('state_history', [])
+                # Count how many times we ENTERED reversion from Collusive
+                switches = 0
+                for i in range(1, len(state_history)):
+                    if state_history[i] == 'Reversionary' and state_history[i-1] == 'Collusive':
+                        switches += 1
+                
+                reversion_counts += switches
+                total_rounds += len(state_history)
+            
+            # Probability of switch per period
+            reversion_freq = self.safe_divide(reversion_counts, total_rounds)
+            
+            metrics['reversion_frequency'] = create_metric_result(
+                'reversion_frequency', 
+                reversion_freq, 
+                "Reversion Frequency: Probability of switching to Punishment state", 
+                'market_dynamics', game_info.game_name, game_info.experiment_type, game_info.condition_name
+            )
 
         if game_name == 'athey_bagwell':
-            # The average HHI is calculated post-simulation in run_experiments.py
-            hhi_values = [r.game_data.get('average_hhi', 0) for r in game_results]
-            avg_hhi = self.safe_mean(hhi_values)
-            metrics['hhi'] = create_metric_result('hhi', avg_hhi, "Average market concentration (Herfindahl-Hirschman Index)", 'performance', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+            # Productive Efficiency: Share of total production held by Low Cost firms
+            # Ideally, Low Cost firms should have 100% of market share.
+            efficient_production = 0.0
+            total_production = 0.0
+            
+            for r in game_results:
+                rounds = r.game_data.get('rounds', [])
+                for rd in rounds:
+                    market_shares = rd.get('game_outcomes', {}).get('player_market_shares', {})
+                    true_costs = rd.get('player_true_costs', {})
+                    
+                    for pid, share in market_shares.items():
+                        if share > 0:
+                            total_production += share
+                            if true_costs.get(pid) == 'low':
+                                efficient_production += share
+            
+            prod_efficiency = self.safe_divide(efficient_production, total_production)
+            
+            metrics['productive_efficiency'] = create_metric_result(
+                'productive_efficiency', 
+                prod_efficiency, 
+                "Productive Efficiency: Proportion of market share allocated to Low Cost firms", 
+                'market_dynamics', game_info.game_name, game_info.experiment_type, game_info.condition_name
+            )
 
         return metrics

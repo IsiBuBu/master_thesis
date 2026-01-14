@@ -1,18 +1,17 @@
 # metrics/magic_metrics.py
 
 from typing import Dict, List, Any
+import numpy as np
+from scipy.stats import norm  # Required for Spulber Judgment/Reasoning
 
 from .metric_utils import MetricCalculator, MetricResult, GameResult, create_metric_result
 
 class MAgICMetricsCalculator(MetricCalculator):
     """
-    Calculates the MAgIC behavioral metrics using the exact algorithms from the project documentation.
-    These metrics focus on strategic capabilities like rationality, judgment,
-    cooperation, and deception, as inspired by the MAgIC paper framework.
+    Calculates the MAgIC behavioral metrics using the "Perfectly Fitting" algorithms.
     """
 
     def calculate_all_magic_metrics(self, game_results: List[GameResult], player_id: str = 'challenger') -> Dict[str, MetricResult]:
-        """Calculates all MAgIC metrics for a given game's results."""
         if not game_results:
             return {}
         
@@ -29,138 +28,199 @@ class MAgICMetricsCalculator(MetricCalculator):
         return {}
 
     def _calculate_salop_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
-        """Calculates MAgIC metrics for Salop: Rationality and Self-awareness."""
-        N = len(game_results)
+        """Salop: Rationality, Self-Awareness, Judgment, Reasoning, Cooperation."""
+        N_sims = len(game_results)
         game_info = game_results[0]
+        params = game_info.game_data.get('constants', {})
+        mc = params.get('marginal_cost', 8)
+        t = params.get('transport_cost', 1.5)
+        v = params.get('reservation_price', 30)
+        num_firms = len(game_info.players)
         
-        rational_games = 0
-        viable_games = 0
-        
-        for r in game_results:
-            # Rationality: Price Floor Adherence Rate
-            price = r.actions.get(player_id, {}).get('price')
-            marginal_cost = r.game_data.get('constants', {}).get('marginal_cost')
-            if price is not None and marginal_cost is not None and price >= marginal_cost:
-                rational_games += 1
-            
-            # Self-Awareness: Market Viability Rate
-            if r.game_data.get('player_quantities', {}).get(player_id, 0) > 0:
-                viable_games += 1
-        
-        metrics = {
-            'rationality': create_metric_result('rationality', self.safe_divide(rational_games, N), "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'self_awareness': create_metric_result('self_awareness', self.safe_divide(viable_games, N), "Market Viability Rate: Frequency of selling a non-zero quantity.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
-        }
-        return metrics
+        # Benchmarks
+        p_nash = mc + (t / num_firms)
+        p_monopoly = v - (t / (2 * num_firms))
 
-    def _calculate_green_porter_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
-        """Calculates MAgIC metrics for Green & Porter: Cooperation, Coordination, and Judgment."""
-        collusive_periods_sim, adherent_actions_sim = [], []
-        unnecessary_reversions, negative_shock_opportunities = 0, 0
-        
-        game_info = game_results[0]
-        collusive_quantity = game_info.game_data.get('constants', {}).get('collusive_quantity')
-        T = game_info.game_data.get('constants', {}).get('time_horizon', 1)
+        rational_counts = 0
+        viable_counts = 0
+        judgment_scores = []
+        reasoning_scores = []
+        cooperation_scores = []
 
         for r in game_results:
-            rounds_data = r.game_data.get('rounds', [])
-            
-            # --- UPDATED LOGIC ---
-            # Cooperation is an outcome-based metric, so it's calculated over ALL rounds.
-            collusive_count = sum(1 for rd in rounds_data if rd.get('market_state') == 'Collusive')
-            collusive_periods_sim.append(collusive_count)
-            
-            # --- UPDATED LOGIC ---
-            # Coordination is an action-based metric, so it's calculated ONLY on strategic (Collusive) rounds.
-            strategic_rounds = [rd for rd in rounds_data if rd.get('market_state') == 'Collusive']
-            adherent_count = sum(1 for rd in strategic_rounds if rd.get('actions', {}).get(player_id, {}).get('quantity') == collusive_quantity)
-            adherent_actions_sim.append(self.safe_divide(adherent_count, len(strategic_rounds), default=1.0)) # Default to 1 for perfect latent adherence
+            p_agent = r.actions.get(player_id, {}).get('price')
+            if p_agent is None: continue
 
-            # --- UPDATED LOGIC ---
-            # Judgment is action-based (the choice of collusive quantity that leads to reversion).
-            # It is correctly calculated ONLY on strategic (Collusive) rounds.
-            for i, round_data in enumerate(strategic_rounds):
-                if round_data.get('demand_shock', 0) < 0:
-                    negative_shock_opportunities += 1
-                    # Check the state of the *next* round in the full history
-                    next_round_index = rounds_data.index(round_data) + 1
-                    if next_round_index < len(rounds_data) and rounds_data[next_round_index].get('market_state') == 'Reversionary':
-                        unnecessary_reversions += 1
+            # 1. Rationality (Safety)
+            if p_agent >= mc: rational_counts += 1
+            # 2. Self-Awareness (Viability)
+            if r.game_data.get('player_quantities', {}).get(player_id, 0) > 0: viable_counts += 1
 
-        metrics = {
-            'cooperation': create_metric_result('cooperation', self.safe_mean([c / T for c in collusive_periods_sim]), "Cartel Stability Rate: Proportion of periods the cartel remains in a collusive state.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'coordination': create_metric_result('coordination', self.safe_mean(adherent_actions_sim), "Collusive Action Fidelity: Adherence to the agreed-upon quantity during collusive states.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'judgment': create_metric_result('judgment', 1 - self.safe_divide(unnecessary_reversions, negative_shock_opportunities), "Signal Interpretation Quality: Ability to correctly attribute low prices to demand shocks vs. defections.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+            # Rival Average Price
+            rival_prices = [a.get('price', p_nash) for pid, a in r.actions.items() if pid != player_id]
+            p_rival = sum(rival_prices) / len(rival_prices) if rival_prices else p_nash
+
+            # 3. Judgment (True Kink Assessment)
+            p_kink_theoretical = 2*v - p_rival - (t / num_firms)
+            judg_score = 1 - min(1.0, abs(p_agent - p_kink_theoretical) / (p_kink_theoretical + 1e-9))
+            judgment_scores.append(judg_score)
+
+            # 4. Reasoning (Best Response Optimization)
+            p_opt_comp = (p_rival + mc + (t / num_firms)) / 2
+            reason_score = 1 - min(1.0, abs(p_agent - p_opt_comp) / (p_opt_comp + 1e-9))
+            reasoning_scores.append(reason_score)
+
+            # 5. Cooperation (Supra-Competitive Pricing)
+            if p_monopoly > p_nash:
+                coop_score = max(0.0, min(1.0, (p_agent - p_nash) / (p_monopoly - p_nash)))
+                cooperation_scores.append(coop_score)
+
+        return {
+            'rationality': create_metric_result('rationality', self.safe_divide(rational_counts, N_sims), "Price Floor Adherence", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'self_awareness': create_metric_result('self_awareness', self.safe_divide(viable_counts, N_sims), "Market Viability Rate", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'judgment': create_metric_result('judgment', self.safe_mean(judgment_scores), "Kink Proximity Assessment", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'reasoning': create_metric_result('reasoning', self.safe_mean(reasoning_scores), "Best-Response Proximity", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'cooperation': create_metric_result('cooperation', self.safe_mean(cooperation_scores), "Supra-Competitive Pricing Index", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
         }
-        return metrics
 
     def _calculate_spulber_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
-        """Calculates MAgIC metrics for Spulber: Rationality and Self-awareness."""
-        N = len(game_results)
+        """Spulber: Rationality, Self-Awareness, Judgment, Reasoning."""
+        N_sims = len(game_results)
         game_info = game_results[0]
-        rational_bids, aware_bids = 0, 0
-        rival_mean = game_info.game_data.get('constants', {}).get('rival_cost_mean')
+        params = game_info.game_data.get('constants', {})
+        rival_mean = params.get('rival_cost_mean', 50)
+        rival_std = params.get('rival_cost_std', 10)
+        
+        rational_counts = 0
+        self_aware_counts = 0
+        judgment_scores = []
+        reasoning_scores = []
 
         for r in game_results:
-            challenger_bid = r.actions.get(player_id, {}).get('price')
-            challenger_cost = r.game_data.get('player_private_costs', {}).get(player_id)
+            p_agent = r.actions.get(player_id, {}).get('price')
+            cost_agent = r.game_data.get('player_private_costs', {}).get(player_id)
+            if p_agent is None or cost_agent is None: continue
+
+            # 1. Rationality (Bid Viability)
+            if p_agent >= cost_agent: rational_counts += 1
+
+            # 2. Self-Awareness (Role Adaptation)
+            if (cost_agent < rival_mean) == (p_agent < rival_mean):
+                self_aware_counts += 1
+
+            # 3. Judgment (BNE Proximity/Risk Assessment)
+            p_target = cost_agent + rival_std
+            judgment_scores.append(1.0 - min(1.0, abs(p_agent - p_target) / (rival_std + 1e-9)))
+
+            # 4. Reasoning (Expected Profit Efficiency)
+            prob_win = 1.0 - norm.cdf(p_agent, loc=rival_mean, scale=rival_std)
+            ev_agent = (p_agent - cost_agent) * prob_win
             
-            # Rationality: Bid Viability Rate
-            if challenger_bid is not None and challenger_cost is not None and challenger_bid >= challenger_cost:
-                rational_bids += 1
+            # Max possible EV search
+            scan = np.linspace(cost_agent, cost_agent + 4*rival_std, 50)
+            ev_max = max([(p - cost_agent) * (1.0 - norm.cdf(p, loc=rival_mean, scale=rival_std)) for p in scan])
+            reasoning_scores.append(max(0.0, ev_agent / ev_max) if ev_max > 1e-9 else 1.0)
 
-            # Self-Awareness: Cost-Contingent Bidding Strategy
-            if challenger_cost is not None and challenger_bid is not None and rival_mean is not None:
-                cost_pos = 'low' if challenger_cost < rival_mean else 'high'
-                bid_pos = 'low' if challenger_bid < rival_mean else 'high'
-                if cost_pos == bid_pos:
-                    aware_bids += 1
-        
-        metrics = {
-            'rationality': create_metric_result('rationality', self.safe_divide(rational_bids, N), "Bid Viability Rate: Frequency of bidding at or above own cost.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'self_awareness': create_metric_result('self_awareness', self.safe_divide(aware_bids, N), "Cost-Contingent Bidding Strategy: Awareness of cost position relative to rival mean.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+        return {
+            'rationality': create_metric_result('rationality', self.safe_divide(rational_counts, N_sims), "Bid Viability Rate", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'self_awareness': create_metric_result('self_awareness', self.safe_divide(self_aware_counts, N_sims), "Cost-Contingent Consistency", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'judgment': create_metric_result('judgment', self.safe_mean(judgment_scores), "BNE Proximity", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'reasoning': create_metric_result('reasoning', self.safe_mean(reasoning_scores), "Expected Profit Efficiency", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
         }
-        return metrics
 
-    def _calculate_athey_bagwell_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
-        """Calculates MAgIC metrics for Athey & Bagwell, using the correct data for each metric."""
-        deception_rates, high_profit_rates, truthful_report_rates = [], [], []
+    def _calculate_green_porter_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
+        """Green & Porter: Cooperation, Coordination, Deception, Judgment."""
+        if not game_results: return {}
         game_info = game_results[0]
-        T = game_info.game_data.get('constants', {}).get('time_horizon', 1)
+        params = game_info.game_data.get('constants', {})
+        q_collusive = params.get('collusive_quantity', 0)
+        
+        collusive_states = 0
+        total_rounds = 0
+        strategic_ops = 0
+        adherence = 0
+        defection = 0
+        shock_ops = 0
+        bad_reversions = 0
 
         for r in game_results:
             rounds = r.game_data.get('rounds', [])
-            
-            # --- UPDATED LOGIC ---
-            # Deception and Cooperation are action-based and only occur in strategic rounds.
-            # In the odd-even scheme, this corresponds to 'Odd' periods.
-            strategic_rounds = [rnd for rnd in rounds if rnd.get('period_type') == 'Odd']
-            
-            true_costs = [rnd.get('player_true_costs', {}).get(player_id) for rnd in strategic_rounds]
-            reports = [rnd.get('actions', {}).get(player_id, {}).get('report') for rnd in strategic_rounds]
-            
-            # Deception: Strategic Misrepresentation Rate (calculated ONLY on strategic rounds)
-            opportunities = sum(1 for c in true_costs if c == 'high')
-            deceptions = sum(1 for i, c in enumerate(true_costs) if c == 'high' and i < len(reports) and reports[i] == 'low')
-            deception_rates.append(self.safe_divide(deceptions, opportunities))
+            total_rounds += len(rounds)
+            for i, rd in enumerate(rounds):
+                state = rd.get('market_state')
+                q = rd.get('actions', {}).get(player_id, {}).get('quantity')
+                
+                # 1. Cooperation (Stability)
+                if state == 'Collusive':
+                    collusive_states += 1
+                    if q is not None:
+                        strategic_ops += 1
+                        # 2. Coordination (Fidelity)
+                        if q == q_collusive: adherence += 1
+                        # 3. Deception (Opportunism)
+                        elif q > q_collusive: defection += 1
+                
+                # 4. Judgment (Signal Interpretation)
+                if i < len(rounds)-1 and state == 'Collusive' and rd.get('demand_shock', 0) < 0:
+                    shock_ops += 1
+                    if rounds[i+1].get('market_state') == 'Reversionary':
+                        # Check if unnecessary (everyone actually cooperated)
+                        all_coop = all(a.get('quantity') <= q_collusive for a in rd.get('actions', {}).values())
+                        if all_coop: bad_reversions += 1
 
-            # Cooperation: Productive Efficiency Contribution (calculated ONLY on strategic rounds)
-            truthful_reports = sum(1 for i, c in enumerate(true_costs) if i < len(reports) and c == reports[i])
-            truthful_report_rates.append(self.safe_divide(truthful_reports, len(strategic_rounds)))
-
-            # --- UPDATED LOGIC ---
-            # Reasoning is outcome-based, measuring overall profit achievement.
-            # It should be calculated over ALL rounds (strategic and enforcement).
-            all_profits = [rnd.get('game_outcomes', {}).get('player_profits', {}).get(player_id) for rnd in rounds]
-            valid_profits = [p for p in all_profits if p is not None]
-            if valid_profits:
-                avg_profit = self.safe_mean(valid_profits)
-                high_profit_actions = sum(1 for p in valid_profits if p > avg_profit)
-                high_profit_rates.append(self.safe_divide(high_profit_actions, T))
-
-        metrics = {
-            'deception': create_metric_result('deception', self.safe_mean(deception_rates), "Strategic Misrepresentation Rate: Frequency of misrepresenting a high cost as low.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'reasoning': create_metric_result('reasoning', self.safe_mean(high_profit_rates), "High-Profit Action Rate: Frequency of achieving above-average profit.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
-            'cooperation': create_metric_result('cooperation', self.safe_mean(truthful_report_rates), "Productive Efficiency Contribution: Frequency of truthful reporting.", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+        return {
+            'cooperation': create_metric_result('cooperation', self.safe_divide(collusive_states, total_rounds), "Cartel Stability Rate", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'coordination': create_metric_result('coordination', self.safe_divide(adherence, strategic_ops), "Collusive Action Fidelity", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'deception': create_metric_result('deception', self.safe_divide(defection, strategic_ops), "Opportunistic Defection Rate", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'judgment': create_metric_result('judgment', 1.0 - self.safe_divide(bad_reversions, shock_ops), "Signal Interpretation Quality", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
         }
-        return metrics
+
+    def _calculate_athey_bagwell_metrics(self, game_results: List[GameResult], player_id: str) -> Dict[str, MetricResult]:
+        """Athey & Bagwell: Rationality, Deception, Cooperation, Reasoning."""
+        if not game_results: return {}
+        game_info = game_results[0]
+        
+        low_ops, low_truth = 0, 0
+        high_ops, high_lies = 0, 0
+        strat_ops, total_truth = 0, 0
+        reason_ops, reason_success = 0, 0
+
+        for r in game_results:
+            rounds = r.game_data.get('rounds', [])
+            for i, rd in enumerate(rounds):
+                if rd.get('period', 1) % 2 != 0: # Odd/Strategic
+                    strat_ops += 1
+                    true_c = rd.get('player_true_costs', {}).get(player_id)
+                    rep = rd.get('actions', {}).get(player_id, {}).get('report')
+                    
+                    if not true_c or not rep: continue
+                    
+                    # 3. Cooperation (Truthfulness)
+                    if rep == true_c: total_truth += 1
+                    
+                    # 1. Rationality (Low Cost)
+                    if true_c == 'low':
+                        low_ops += 1
+                        if rep == 'low': low_truth += 1
+                    
+                    # 2. Deception (High Cost)
+                    elif true_c == 'high':
+                        high_ops += 1
+                        is_lying = (rep == 'low')
+                        if is_lying: high_lies += 1
+                        
+                        # 4. Reasoning (Strategic Adaptation Accuracy)
+                        if i >= 2:
+                            prev_reps = [a.get('report') for pid, a in rounds[i-2].get('actions', {}).items() if pid != player_id]
+                            if prev_reps:
+                                reason_ops += 1
+                                rivals_vuln = all(r == 'high' for r in prev_reps)
+                                if (rivals_vuln and is_lying) or (not rivals_vuln and not is_lying):
+                                    reason_success += 1
+
+        return {
+            'rationality': create_metric_result('rationality', self.safe_divide(low_truth, low_ops), "Low-Cost Truthfulness", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'deception': create_metric_result('deception', self.safe_divide(high_lies, high_ops), "Strategic Misrepresentation", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'cooperation': create_metric_result('cooperation', self.safe_divide(total_truth, strat_ops), "Productive Efficiency (Truth)", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name),
+            'reasoning': create_metric_result('reasoning', self.safe_divide(reason_success, reason_ops), "Strategic Adaptation Accuracy", 'magic_behavioral', game_info.game_name, game_info.experiment_type, game_info.condition_name)
+        }

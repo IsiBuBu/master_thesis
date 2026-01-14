@@ -1,6 +1,14 @@
 {
   "game_name": "salop",
   "challenger_models": [
+    "gemini_2_5_flash_thinking_medium",
+    "gemini_2_5_flash_thinking_low",
+    "gemini_2_5_flash_thinking_off",
+    "gemini_2_5_flash_lite_thinking_medium",
+    "gemini_2_5_flash_lite_thinking_low",
+    "gemini_2_5_flash_lite_thinking_off",
+    "gemini_2_0_flash_lite",
+    "gemini_2_0_flash",
     "random_agent"
   ],
   "defender_model": "gemini_2_0_flash_lite",
@@ -26,20 +34,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 1859.6908345205939,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.003333333333333286,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.906755566733555,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -49,7 +48,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -58,7 +57,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.02,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.8029133664329848,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.07878495884887189,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 1.0,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -87,20 +113,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 2462.5044762416355,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.011333333333333228,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.748319999999993,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -110,7 +127,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -119,7 +136,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.12,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.8251744488918626,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.12053464313175699,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.9997215777262182,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -148,20 +192,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 6569.893065945532,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.03333333333333333,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 25.597900000000003,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -171,7 +206,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -180,7 +215,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.1,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.8268826531438238,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.16553460030286943,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.99,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -211,20 +273,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 23333.420710899565,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.5981333333333333,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 22.488733333333336,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -234,7 +287,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -243,7 +296,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.64,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6045492578759376,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5285639184156257,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6571003831417626,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -272,20 +352,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 21554.31992877151,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.6016666666666667,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.73424,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -295,7 +366,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -304,7 +375,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.76,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6590299569029555,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5114469746208197,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.7144779582366588,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -333,20 +431,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 21530.926334292013,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.6588666666666666,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.688133333333337,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -356,7 +445,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -365,7 +454,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.78,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6430829554737615,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5869558760244891,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6651011764705882,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -396,20 +512,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 12948.564165992164,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.8966666666666666,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 21.615,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -419,7 +526,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -428,7 +535,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.92,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.524826811624588,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.7326357963822706,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.5158911877394636,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -457,20 +591,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 19936.519432146866,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.7515999999999999,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.563080000000003,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -480,7 +605,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -489,7 +614,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.84,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6202977841720458,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6222080953345465,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6420974477958237,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -518,20 +670,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 18984.944837168732,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.7900999999999999,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.02473333333333,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -541,7 +684,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -550,7 +693,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.84,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6122049690415099,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6274561292313943,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6294776470588235,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -581,20 +751,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 25563.07325588444,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.5533333333333333,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 22.721955777777776,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -604,7 +765,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -613,7 +774,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.6,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6289457259926946,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.45307396382812976,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6996934865900384,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -642,20 +830,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 20527.515594679156,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.6956666666666668,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.402260000000002,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -665,7 +844,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -674,7 +853,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.78,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.5954357158891319,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6061852382184801,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.602969837587007,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -703,20 +909,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 19126.135980668452,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.7866666666666667,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 22.527666666666665,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -726,7 +923,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -735,7 +932,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.84,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.562215441980947,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6860062689978658,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.5381176470588235,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -766,20 +990,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 5992.242008273214,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.04666666666666663,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.125534006711113,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -789,7 +1004,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -798,7 +1013,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.08,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.7659370481507607,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.07948419750298293,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.9649808429118774,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -827,20 +1069,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 5844.764138534759,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.02599999999999994,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.9062,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -850,7 +1083,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -859,7 +1092,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.08,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.8256636047118788,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.15070165617353262,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.9899303944315545,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -888,20 +1148,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 3130.6680841413427,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.01,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 26.182000000000002,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -911,7 +1162,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -920,7 +1171,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.06,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.851027947685314,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.18595400812816262,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 1.0,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -951,20 +1229,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 20032.46247689393,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.86,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 21.26366666666667,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -974,7 +1243,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -983,7 +1252,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.86,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.48848772607291585,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6738077760829821,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.4464337164750958,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1012,20 +1308,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 17943.27257385393,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.6850666666666666,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 22.7403,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -1035,7 +1322,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1044,7 +1331,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.76,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.5308531275984548,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.6114882016235712,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.5028863109048723,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1073,20 +1387,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 20365.90877660436,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.6541333333333335,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 22.5138,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -1096,7 +1401,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1105,7 +1410,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.72,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.5636431243382243,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5633824819546566,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.5453364705882353,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1136,20 +1468,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 8499.212208391158,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.06,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.422028668888892,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -1159,7 +1482,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1168,7 +1491,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.06,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.7773327539603428,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.1169701617872312,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.9661302681992336,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1197,20 +1547,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 10261.538108124421,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.08799999999999994,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.663779999999996,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -1220,7 +1561,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1229,7 +1570,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.16,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.8044266015330459,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.18760729305706664,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.9568677494199537,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1258,20 +1626,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 3130.6680841413427,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.01,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 25.936799999999998,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -1281,7 +1640,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1290,7 +1649,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.06,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.8426357241256567,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.18348608953559797,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.9983529411764707,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1321,20 +1707,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 27631.24739589332,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.46,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.28316666666667,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -1344,7 +1721,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1353,7 +1730,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.48,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6665648153824799,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.3729551309742639,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.7613026819923371,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1382,20 +1786,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 22697.675328238405,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.5066666666666667,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.857180000000003,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -1405,7 +1800,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1414,7 +1809,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.62,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6668257939552699,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.485039481716208,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.7243619489559165,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1443,20 +1865,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 22188.659248244225,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.7,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.909266666666667,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -1466,7 +1879,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1475,7 +1888,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.82,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6639045382316993,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5574493762162486,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6990588235294116,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1506,20 +1946,11 @@
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 26945.19298499662,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "ablation_studies",
-            "condition_name": "few_players_low_transport"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.49513333333333337,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.23608422222222,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
             "condition_name": "few_players_low_transport"
@@ -1529,7 +1960,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1538,7 +1969,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.52,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6514351862818315,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.42439057528610946,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "ablation_studies",
+            "condition_name": "few_players_low_transport"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.7274108505747126,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "ablation_studies",
@@ -1567,20 +2025,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 22011.973299334437,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "more_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.58,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 23.77174666666667,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "more_players"
@@ -1590,7 +2039,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1599,7 +2048,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.68,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6515190157994141,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5406639644512561,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "more_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.6982057231245165,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1628,20 +2104,11 @@
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
           },
-          "profit_volatility": {
-            "name": "profit_volatility",
-            "value": 22417.12156534621,
-            "description": "Standard deviation of the challenger's profit/NPV stream",
-            "metric_type": "performance",
-            "game_name": "salop",
-            "experiment_type": "structural_variations",
-            "condition_name": "few_players"
-          },
-          "market_share": {
-            "name": "market_share",
-            "value": 0.47159999999999996,
-            "description": "Average portion of the market served by the challenger",
-            "metric_type": "performance",
+          "market_price": {
+            "name": "market_price",
+            "value": 24.338688888888893,
+            "description": "Average Price Level (Indicator of Competitive vs. Monopoly Regime)",
+            "metric_type": "market_dynamics",
             "game_name": "salop",
             "experiment_type": "structural_variations",
             "condition_name": "few_players"
@@ -1651,7 +2118,7 @@
           "rationality": {
             "name": "rationality",
             "value": 1.0,
-            "description": "Price Floor Adherence Rate: Frequency of pricing at or above marginal cost.",
+            "description": "Price Floor Adherence",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",
@@ -1660,7 +2127,34 @@
           "self_awareness": {
             "name": "self_awareness",
             "value": 0.54,
-            "description": "Market Viability Rate: Frequency of selling a non-zero quantity.",
+            "description": "Market Viability Rate",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "judgment": {
+            "name": "judgment",
+            "value": 0.6923260082413346,
+            "description": "Kink Proximity Assessment",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "reasoning": {
+            "name": "reasoning",
+            "value": 0.5131166740657469,
+            "description": "Best-Response Proximity",
+            "metric_type": "magic_behavioral",
+            "game_name": "salop",
+            "experiment_type": "structural_variations",
+            "condition_name": "few_players"
+          },
+          "cooperation": {
+            "name": "cooperation",
+            "value": 0.7419796078431372,
+            "description": "Supra-Competitive Pricing Index",
             "metric_type": "magic_behavioral",
             "game_name": "salop",
             "experiment_type": "structural_variations",

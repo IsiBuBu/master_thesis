@@ -55,13 +55,23 @@ class CorrelationAnalyzer:
         """
         hypotheses = []
         
+        # --- UPDATED METRIC SETS (As per the new "Perfectly Fitting" selection) ---
         game_metrics = {
-            'salop': ['rationality', 'self_awareness'],
-            'green_porter': ['cooperation', 'coordination', 'judgment'],
-            'spulber': ['rationality', 'self_awareness'],
-            'athey_bagwell': ['deception', 'cooperation', 'reasoning']
+            'salop': [
+                'rationality', 'self_awareness', 'judgment', 'reasoning', 'cooperation'
+            ],
+            'spulber': [
+                'rationality', 'self_awareness', 'judgment', 'reasoning'
+            ],
+            'green_porter': [
+                'cooperation', 'coordination', 'deception', 'judgment'
+            ],
+            'athey_bagwell': [
+                'rationality', 'deception', 'cooperation', 'reasoning'
+            ]
         }
         
+        # Core performance targets to correlate against
         performance_targets = ['win_rate', 'average_profit']
 
         for game, magic_metrics in game_metrics.items():
@@ -94,36 +104,36 @@ class CorrelationAnalyzer:
             self.logger.error("Summary CSV files or config.json not found. Please ensure analysis steps ran correctly.")
             return
 
-        # --- UPDATED LOGIC: Include all models from the configuration ---
         models_to_include = list(config.get('model_configs', {}).keys())
         
-        # Filter dataframes to include all desired models
+        # Filter dataframes
         perf_df_filtered = perf_df_raw[perf_df_raw['model'].isin(models_to_include)]
         magic_df_filtered = magic_df_raw[magic_df_raw['model'].isin(models_to_include)]
 
-        # --- CORRECTED LOGIC: Explicitly filter OUT ablation studies ---
-        # A structural condition must contain 'players' but not be part of an ablation study.
+        # Filter for structural conditions only (exclude ablations/hyperparams for main correlations)
         structural_conditions = [
             c for c in perf_df_filtered['condition'].unique() 
-            if ('players' in c) and ('ablation' not in c) and ('low_persistence' not in c) and ('low_transport' not in c) and ('wide_cost_range' not in c) and ('low_discount_factor' not in c)
+            if ('players' in c) and ('ablation' not in c) and ('low_persistence' not in c) 
+            and ('low_transport' not in c) and ('wide_cost_range' not in c) 
+            and ('low_discount_factor' not in c)
         ]
         
         perf_df_struct = perf_df_filtered[perf_df_filtered['condition'].isin(structural_conditions)]
         magic_df_struct = magic_df_filtered[magic_df_filtered['condition'].isin(structural_conditions)]
 
-        # Pivot and merge the clean data for structural variations
+        # Pivot and merge
         perf_df = perf_df_struct.pivot_table(index=['game', 'model', 'condition'], columns='metric', values='mean').reset_index()
         magic_df = magic_df_struct.pivot_table(index=['game', 'model', 'condition'], columns='metric', values='mean').reset_index()
         merged_df = pd.merge(perf_df, magic_df, on=['game', 'model', 'condition'])
         
-        # Exclude random agent for meaningful correlation analysis
+        # Exclude random agent for correlation analysis
         merged_df = merged_df[merged_df['model'] != 'random_agent'].copy()
 
         if merged_df.empty:
-            self.logger.warning("After filtering for structural variations, the dataset is empty. No correlations to analyze.")
+            self.logger.warning("After filtering, the dataset is empty. No correlations to analyze.")
             return
 
-        # Define analysis scopes: pooled structural, and each structural condition separately
+        # Scopes: Pooled + Per-Condition
         analysis_scopes = {'pooled': merged_df}
         for condition_name in merged_df['condition'].unique():
             analysis_scopes[condition_name] = merged_df[merged_df['condition'] == condition_name]
@@ -144,7 +154,7 @@ class CorrelationAnalyzer:
         self._save_results(all_correlation_results)
 
     def _test_hypothesis(self, hypothesis: CorrelationHypothesis, df: pd.DataFrame) -> Optional[CorrelationResult]:
-        """Performs Pearson correlation test and calculates the 95% CI for a single hypothesis."""
+        """Performs Pearson correlation test and calculates the 95% CI."""
         magic_col = hypothesis.magic_metric
         perf_col = hypothesis.performance_metric
         
@@ -156,17 +166,13 @@ class CorrelationAnalyzer:
         if n_samples < 3:
             return None
 
-        if subset_df[magic_col].nunique() == 1 or subset_df[perf_col].nunique() == 1:
+        if subset_df[magic_col].nunique() <= 1 or subset_df[perf_col].nunique() <= 1:
             corr, p_value, ci_low, ci_high = 0.0, 1.0, 0.0, 0.0
         else:
-            if n_samples >= 3:
-                result = pearsonr(subset_df[magic_col], subset_df[perf_col])
-                corr, p_value = result.statistic, result.pvalue
-                ci = result.confidence_interval(confidence_level=0.95)
-                ci_low, ci_high = ci.low, ci.high
-            else:
-                corr, p_value = pearsonr(subset_df[magic_col], subset_df[perf_col])
-                ci_low, ci_high = np.nan, np.nan
+            result = pearsonr(subset_df[magic_col], subset_df[perf_col])
+            corr, p_value = result.statistic, result.pvalue
+            ci = result.confidence_interval(confidence_level=0.95)
+            ci_low, ci_high = ci.low, ci.high
 
         return CorrelationResult(
             hypothesis=hypothesis,
@@ -180,7 +186,7 @@ class CorrelationAnalyzer:
     def _save_results(self, results: List[Dict[str, Any]]):
         """Saves the correlation results to a CSV file."""
         if not results:
-            self.logger.warning("No correlation results were generated to save.")
+            self.logger.warning("No correlation results were generated.")
             return
 
         output_path = self.analysis_dir / "correlations_analysis_structural.csv"
